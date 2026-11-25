@@ -31,6 +31,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: v1-projector
+    resource: /sources/owner-decision-v1-projector.md
+    title: Version 1 projector decision
 ---
 
 # Goal
@@ -87,7 +90,7 @@ The insurance-and-permits line above is a planning number. No source records a p
 
 # A separate feasibility range
 
-The [November 2026 feasibility study](../sources/feasibility-research.md) does not use $175,000. Its planning estimates, which it says are not quotes, put a multimedia layer at about $115,000 on an entry tier and about $275,000 or more on a professional tier, and starting capital for a professional launch at $250,000 to $400,000. A first-year insurance package is estimated at $12,000 to $25,000, against about $2,000 for insurance and permits together on the deck. The study is about buying and operating a projection dome. The deck is about a five-day pilot. Coco's November 25 update budgets four days of public programming inside the April 21-25 festival window. Both day counts stay on the record.[^coco-tracker] The estimates are unpacked on the [financial model](../business/financial-model.md) and the [projection page](../dome/projection-and-av.md).[^feasibility]
+The [November 2026 feasibility study](../sources/feasibility-research.md) does not use $175,000. Its planning estimates, which it says are not quotes, put a multimedia layer at about $115,000 on an entry tier and about $275,000 or more on a professional tier, and starting capital for a professional launch at $250,000 to $400,000. A first-year insurance package is estimated at $12,000 to $25,000, against about $2,000 for insurance and permits together on the deck. The study is about buying and operating a projection dome. The deck is about a five-day pilot. Coco's November 25 update budgets four days of public programming inside the April 21-25 festival window. Both day counts stay on the record.[^coco-tracker] On 2026-11-25, Owen decided that version 1 is projector-based, so the study's projection estimates are the planning path for that version. The decision does not adopt those dollar figures, and it does not replace the deck's $175,000 goal or Coco's working-number confirmation of that goal. LED remains a possible later upgrade. The estimates are unpacked on the [financial model](../business/financial-model.md) and the [projection page](../dome/projection-and-av.md).[^feasibility][^v1-projector]
 
 The [Pacific Domes 50-foot brochure](../sources/pacific-domes-50ft-brochure.md) retrieved 2026-11-25 does not print a price. It does not change the $175,000 goal or the study's August 2024 list prices. Those list prices remain a different document, quoted on [dome hardware](../dome/hardware.md).[^pacific-brochure]
 
@@ -99,3 +102,4 @@ The [Pacific Domes 50-foot brochure](../sources/pacific-domes-50ft-brochure.md) 
 [^discord-general]: Discord #general, November 23-24
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
+[^v1-projector]: Version 1 projector decision

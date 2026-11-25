@@ -52,6 +52,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: v1-projector
+    resource: /sources/owner-decision-v1-projector.md
+    title: Version 1 projector decision
 ---
 
 # Site and structure
@@ -59,7 +62,7 @@ sources:
 - The [pilot deck](../pilot/april-2027.md) still requires a confirmed site, delivery responsibilities, and site approval. The [community notes](../venue/ix-art-park.md) associate the project with IX Art Park. The park's own site does not mention EcoDome. Its outdoor rental platform is about 150 by 100 feet, which is a measurement, not a booking.[^explorers-deck][^community-context][^ix-website]
 - An April 10, 2025 interview says the founder was then speaking with location partners, describes support from the City of Charlottesville, and aims at a prime downtown location. The official site calls the city a partner in a vision sentence and prints no address. No source files a contract, a permit, or a chosen parcel. See [site options](../venue/site-options.md).[^interview][^official-site]
 - No filed source records an issued permit, a certificate of occupancy, or a paid insurance premium. The deck budgets about $2,000 for insurance and permits and lists approvals as future work.[^explorers-deck]
-- The [EARS specification](../dome/geometry.md) says mounting height, entrance, structural ribs, LED panel geometry, and seating are not finalized. The deck proposes a Pacific Domes 50-foot projection package. The official site says "LED-panel dome." The interview says "interactive dome." The notes say "hemispherical video dome." On November 25 Coco stated the April plan as a temporary 50-foot projection dome, with LED as the longer-term vision. That matches the November 23 channel plan and is not a purchase.[^ears-spec][^official-site][^interview][^coco-tracker]
+- The [EARS specification](../dome/geometry.md) says mounting height, entrance, structural ribs, LED panel geometry, and seating are not finalized. The deck proposes a Pacific Domes 50-foot projection package. The official site says "LED-panel dome." The interview says "interactive dome." The notes say "hemispherical video dome." Version 1's display is no longer in that open list. See [resolved for version 1](#resolved-for-version-1).[^ears-spec][^official-site][^interview][^v1-projector][^coco-tracker]
 - Hemisphere height in the specification is an assumption. The deck's diagram is a portable geodesic-style dome, not labeled as a mathematical hemisphere. The Pacific Domes brochure prints ceiling height 24.5 ft and labels it 7.5 m, against the specification's 7.62 m hemisphere and the study's about 25 ft. The brochure also labels the 50 ft diameter as 15 m, against the attested 15.24 m.[^pacific-brochure]
 - Seated capacity of 175 and standing capacity of 250 are proposed, and the deck says they depend on layout and approvals. The specification's audience marker is "up to 250" and must be labeled conceptual. The official site and the interview also say 250 and do not split seated from standing. The [feasibility study](../sources/feasibility-research.md) quotes other 50-foot operators at about 150 to 200 seated and 260 to 300 standing, and says the fire official sets the load. The Pacific Domes brochure prints 300 standing, 200 in rows, 170 at a buffet, and 150 at round tables. No source picks one number.[^feasibility][^pacific-brochure]
 - A 2016 article describes a geodesic dome under an IX exhibit called Nest. The park's 2026 pages do not mention it. Whether it is still there, and whether it is vegetative, is unanswered. It is not EcoDome.[^nest-2016]
@@ -89,7 +92,7 @@ sources:
 - Kahlil recently bought dome-related equipment. The kind of equipment is not recorded.
 - The notes ask whether similar domes near Charlottesville can be toured. No tour is filed. The Nest geodesic dome, if it remains, is a park exhibit, not a 50-foot venue. Pacific Domes appears as a proposed package, not as a local room to visit. The feasibility study says it found no central Virginia company renting large geodesic event domes. See [competition](../competition/central-virginia.md).[^feasibility]
 - A frame and cover are described as available to purchase, without a liner or AV. Asking price, manufacturer, year, cover type, and flame certificate are not in the study.
-- The study's display path is multi-projector 360-degree projection. The official site says LED panel. On November 23, Discord #general recorded a stated plan, unverified and not a signed decision: projection for a proof of concept and LED for a final build. Coco restated that shape on November 25 as the April plan versus a longer-term LED vision. The Pacific Domes brochure lists projection covers, including blackout vinyl and theatre fabric for daytime interior projection. It does not choose a cover, and the Pacific Domes conversation is not a booking. How well projection works on a sunny day is still open. See [projection and AV](../dome/projection-and-av.md).[^feasibility][^discord-general][^pacific-brochure][^coco-tracker]
+- How well a projector-based version 1 works on a sunny day is still open. Whether a later build uses LED or OLED panels is also open. The November 23 channel plan named LED for a final build and was not itself the version-1 decision. The Pacific Domes brochure lists projection covers and does not choose one. The Pacific Domes conversation is not a booking. See [projection and AV](../dome/projection-and-av.md).[^discord-general][^pacific-brochure][^coco-tracker]
 - The brochure's pallet lines print inches and meters that do not convert into each other. Its snow line is printed as "20 lbs @ 130 mph" beside 100 mph with no snow, and it does not say whether the 20 pounds is per square foot. The standard package lists two hoop doors; the deck diagram shows a hoop exit, a tunnel entrance, and a hoop exit.[^pacific-brochure][^explorers-deck]
 - Whether a seasonal ticketed run plus mobile rentals will be pursued, and in which county, is not decided. The 180-day temporary-structure line and the Albemarle special-use path are described on the [permits page](../regulations/virginia-permits.md) and are not a filed application.
 - Starting capital in the study is an estimate of $250,000 to $400,000. The deck's pilot goal is $175,000. Insurance is estimated at $12,000 to $25,000 a year in the study and about $2,000 for insurance and permits on the deck.
@@ -103,6 +106,10 @@ sources:
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
 - [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named.[^coco-tracker]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
+
+# Resolved for version 1
+
+- Display technology for version 1 is resolved. On 2026-11-25, Owen, the project owner, confirmed the first version will be a projector-based system. The same day, Coco stated the April plan as a temporary 50-foot projection dome and LED as the longer-term vision. LED or OLED panels remain a possible later upgrade. Older figures stay side by side and are not withdrawn: the study's path is multi-projector 360-degree projection, the official site says LED panel, the deck proposes a Pacific Domes projection package, and the November 23 Discord note recorded projection for a proof of concept and LED for a final build. The decision does not pick a projector count or a budget, and it is not a purchase. See [projection and AV](../dome/projection-and-av.md).[^v1-projector][^feasibility][^discord-general][^coco-tracker]
 
 [^ears-spec]: EARS requirements specification
 [^community-context]: Community context notes
@@ -119,3 +126,4 @@ sources:
 [^prototype-links]: Spatial-simulator prototype links
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
+[^v1-projector]: Version 1 projector decision

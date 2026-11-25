@@ -17,3 +17,4 @@
 * [Spatial-simulator prototype links](simulator-prototype-links.md) - Claude, Muse, and Grok Bot explore links for spatial-simulator prototypes, recorded November 23, 2026.
 * [Pacific Domes 50 ft brochure](pacific-domes-50ft-brochure.md) - Pacific Domes 50-foot event-dome brochure retrieved 2026-11-25, with dimensions, capacity, covers, and assembly, and no printed price.
 * [Coco tracker update, November 25](coco-tracker-update.md) - Paraphrase of Coco's November 25, 2026 tracker update to Owen, including a Tom Tom letter of support.
+* [Version 1 projector decision](owner-decision-v1-projector.md) - Owen's November 25, 2026 decision that the first EcoDome version is a projector-based system.
