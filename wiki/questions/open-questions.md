@@ -56,7 +56,7 @@ sources:
     resource: /sources/owner-decision-v1-projector.md
     title: Version 1 projector decision
   - id: holiday-message
-    resource: /sources/owen-holiday-message.md
+    resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
 ---
 
@@ -107,9 +107,9 @@ sources:
 - A renewable-powered LLM inference use of the dome was floated. The economics are unproven and need numbers. A calculator was shared; it is not a budget.[^discord-general]
 - A dome explorers cohort, stacked local meetup chapters, and a Reality Hack application were proposed. None is confirmed. EcoDome has not been recorded as a Tom Tom community partner. A letter of support from the Tom Tom Foundation has been received and is not filed here. That letter is not partner-program membership. A LinkedIn post's November 28 Round 2 close was not confirmed on the program page.[^discord-general][^coco-tracker]
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
-- [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Owen's November 25 note also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
+- [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Her LinkedIn note the same day also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
-- What "now nationally" means in Owen's November 25 note is not defined. No tour, chapter, or national partner is named. The public site and the deck still describe a Charlottesville project.[^holiday-message]
+- What "now nationally" means in Coco's November 25 LinkedIn note is not defined. No tour, chapter, or national partner is named. The public site and the deck still describe a Charlottesville project.[^holiday-message]
 - The holiday note linked a presentation and Discord, and those URLs were not supplied.[^holiday-message]
 
 # Resolved for version 1

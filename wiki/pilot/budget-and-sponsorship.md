@@ -35,7 +35,7 @@ sources:
     resource: /sources/owner-decision-v1-projector.md
     title: Version 1 projector decision
   - id: holiday-message
-    resource: /sources/owen-holiday-message.md
+    resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
 ---
 
@@ -65,7 +65,7 @@ On November 24, Cocolata8 described a combination approach in Discord #general: 
 
 On November 25, Coco confirmed $175,000 as the working pilot budget. She still called it a working number, not a signed budget. The deck's proposed goal and this confirmation are the same figure. The study's larger capital ranges stay beside them. She repeated the aim that a mix of local and national sponsors would cover the build, the tech, and the people so admission can be pay-what-you-can. She is also asking for ideas for tech sponsors for [Hackadome](../community/hackadome.md). No sponsor is named. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
 
-On November 25, Owen's [holiday note](../sources/owen-holiday-message.md) asks people to introduce possible sponsors and says the project is looking for local and national sponsors to cover the build, the tech, and the people so admission can be pay-what-you-can. That repeats the November 24 aim as a public ask. It does not replace Coco's working-number confirmation of $175,000, and it is not a signed sponsorship. The asks are on [holiday outreach](../community/holiday-outreach.md).[^holiday-message]
+On November 25, Coco's [LinkedIn note](../sources/coco-linkedin-holiday.md) asks people to send Coco a name or make an introduction, and says the project is looking for local and national sponsors to cover the build, the tech, and the people so admission can be pay-what-you-can. That repeats the November 24 aim as a public ask. It does not replace her working-number confirmation of $175,000, and it is not a signed sponsorship. The asks are on [holiday outreach](../community/holiday-outreach.md).[^holiday-message]
 
 # Sponsorship
 

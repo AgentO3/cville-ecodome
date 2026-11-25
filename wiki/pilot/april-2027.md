@@ -20,7 +20,7 @@ sources:
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
   - id: holiday-message
-    resource: /sources/owen-holiday-message.md
+    resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
 ---
 
@@ -63,7 +63,7 @@ The team is meeting with [IX Art Park](../venue/ix-art-park.md) about location, 
 
 She also described [Hackadome](../community/hackadome.md): artists and tech people build experiences before the festival, test them in the dome, and the community tries them during Tom Tom. She wants that featured first on the tracker. Dates are not set. The note does not say Hackadome is the deck's one-day media lab.
 
-On November 25, Owen's [holiday note](../sources/owen-holiday-message.md) says the team is working toward a 50-foot pop-up dome in Charlottesville for Tom Tom 2027, with Hackadome leading into the festival. "Pop-up" matches the deck's temporary first experiment. Hackadome is a new name. The note does not say whether it is the deck's pre-festival hackathon, the Reality Hack mark on those slides, or the Dome Tools idea, and it does not give dates or a format.[^holiday-message]
+On November 25, Coco's [LinkedIn note](../sources/coco-linkedin-holiday.md) says the team is working toward a 50-foot pop-up dome in Charlottesville for Tom Tom 2027, with Hackadome leading into the festival. "Pop-up" matches the deck's temporary first experiment. The note does not say whether it is the deck's pre-festival hackathon, the Reality Hack mark on those slides, or the Dome Tools idea, and it does not give dates or a format.[^holiday-message]
 
 # Money and reporting
 

@@ -22,6 +22,6 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `pacific-domes-50ft-event-dome-brochure-2026-11-25.md` | Text extraction of the Pacific Domes 50 ft Event Dome brochure, retrieved 2026-11-25. The PDF was about 18 MB and was not stored. The footer email and phone were left out. |
 | `coco-tracker-update-2026-11-25.md` | Paraphrase of Coco's November 25, 2026 tracker update to Owen. The Tom Tom letter of support is the only item described as received. |
 | `owner-decision-v1-projector-2026-11-25.md` | Owen's November 25, 2026 decision that the first EcoDome version is a projector-based system. |
-| `owen-holiday-message-2026-11-25.md` | Owen's November 25, 2026 holiday note to the Fellowship of the Dome. The typo "here'a" was corrected to "here's". Presentation and Discord URLs were not supplied. |
+| `coco-linkedin-holiday-2026-11-25.md` | Coco's November 25, 2026 LinkedIn note to the Fellowship of the Dome, from the EcoDome profile cocolata-ecodome. The typo "here'a" was corrected to "here's". Presentation and Discord URLs were not supplied. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.
