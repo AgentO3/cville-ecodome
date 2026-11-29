@@ -34,6 +34,9 @@ sources:
   - id: v1-projector
     resource: /sources/owner-decision-v1-projector.md
     title: Version 1 projector decision
+  - id: holiday-message
+    resource: /sources/coco-linkedin-holiday.md
+    title: Holiday message, November 25
 ---
 
 # Goal
@@ -61,6 +64,8 @@ Proposed admission is free and pay-what-you-can. A sponsorship focus area, "comm
 On November 24, Cocolata8 described a combination approach in Discord #general: ideally sponsors cover the full pilot cost, including build, tech, and people, so admission can stay pay-what-you-can; a mix of local sponsors and national tech sponsors would support the hackathon; BeCamp was named as a possible conversation; and an aligned lead sponsor naming the dome for the event was left open. None of that is a signed sponsorship. The paraphrase is the [Discord note](../sources/discord-general-2026-11-23-24.md).[^discord-general]
 
 On November 25, Coco confirmed $175,000 as the working pilot budget. She still called it a working number, not a signed budget. The deck's proposed goal and this confirmation are the same figure. The study's larger capital ranges stay beside them. She repeated the aim that a mix of local and national sponsors would cover the build, the tech, and the people so admission can be pay-what-you-can. She is also asking for ideas for tech sponsors for [Hackadome](../community/hackadome.md). No sponsor is named. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
+
+On November 25, Coco's [LinkedIn note](../sources/coco-linkedin-holiday.md) asks people to send Coco a name or make an introduction, and says the project is looking for local and national sponsors to cover the build, the tech, and the people so admission can be pay-what-you-can. That repeats the November 24 aim as a public ask. It does not replace her working-number confirmation of $175,000, and it is not a signed sponsorship. The asks are on [holiday outreach](../community/holiday-outreach.md).[^holiday-message]
 
 # Sponsorship
 
@@ -103,3 +108,4 @@ The [Pacific Domes 50-foot brochure](../sources/pacific-domes-50ft-brochure.md) 
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
 [^v1-projector]: Version 1 projector decision
+[^holiday-message]: Holiday message, November 25

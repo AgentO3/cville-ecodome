@@ -19,6 +19,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: holiday-message
+    resource: /sources/coco-linkedin-holiday.md
+    title: Holiday message, November 25
 ---
 
 # Proposal
@@ -60,6 +63,8 @@ The team is meeting with [IX Art Park](../venue/ix-art-park.md) about location, 
 
 She also described [Hackadome](../community/hackadome.md): artists and tech people build experiences before the festival, test them in the dome, and the community tries them during Tom Tom. She wants that featured first on the tracker. Dates are not set. The note does not say Hackadome is the deck's one-day media lab.
 
+On November 25, Coco's [LinkedIn note](../sources/coco-linkedin-holiday.md) says the team is working toward a 50-foot pop-up dome in Charlottesville for Tom Tom 2027, with Hackadome leading into the festival. "Pop-up" matches the deck's temporary first experiment. The note does not say whether it is the deck's pre-festival hackathon, the Reality Hack mark on those slides, or the Dome Tools idea, and it does not give dates or a format.[^holiday-message]
+
 # Money and reporting
 
 The fundraising goal, the approximate allocation, pay-what-you-can admission, and the proposed sponsor terms are on the [budget page](budget-and-sponsorship.md). Coco is named on the deck as founder and as the person to start a sponsor conversation with. This page does not repeat a surname.
@@ -70,3 +75,4 @@ Proposed reporting, still to be agreed, would cover programs and sessions delive
 [^official-site]: Official site
 [^interview]: CanvasRebel founder interview
 [^coco-tracker]: Coco tracker update, November 25
+[^holiday-message]: Holiday message, November 25

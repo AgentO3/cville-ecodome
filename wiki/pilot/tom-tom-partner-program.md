@@ -14,6 +14,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: holiday-message
+    resource: /sources/coco-linkedin-holiday.md
+    title: Holiday message, November 25
 ---
 
 # Dates already in the wiki
@@ -28,5 +31,8 @@ This page does not say EcoDome has joined the program. The [Discord notes](../co
 
 On November 25, Coco said the Tom Tom Foundation has sent a letter of support, and that tracker items which had been marked not started now have conversations underway. The letter is the one item she described as received. It is not membership in this partner program, and it is not a booking of the April 21-25 window. She is budgeting four days of public programming inside that window. The [April 2027 pilot](april-2027.md) still carries the deck's five-day proposal beside that. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
 
+Coco's November 25 [LinkedIn note](../sources/coco-linkedin-holiday.md) restates the aim as a 50-foot pop-up in Charlottesville for Tom Tom 2027, with Hackadome leading into the festival. It does not say EcoDome has joined the partner program, and it does not set Hackadome's dates.[^holiday-message]
+
 [^discord-general]: Discord #general, November 23-24
 [^coco-tracker]: Coco tracker update, November 25
+[^holiday-message]: Holiday message, November 25
