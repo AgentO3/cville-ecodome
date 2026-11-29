@@ -21,5 +21,6 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `simulator-prototype-links-2026-11-23.md` | Claude, Muse, and Grok Bot explore links for spatial-simulator prototypes, recorded 2026-11-23. |
 | `pacific-domes-50ft-event-dome-brochure-2026-11-25.md` | Text extraction of the Pacific Domes 50 ft Event Dome brochure, retrieved 2026-11-25. The PDF was about 18 MB and was not stored. The footer email and phone were left out. |
 | `coco-tracker-update-2026-11-25.md` | Paraphrase of Coco's November 25, 2026 tracker update to Owen. The Tom Tom letter of support is the only item described as received. |
+| `owner-decision-v1-projector-2026-11-25.md` | Owen's November 25, 2026 decision that the first EcoDome version is a projector-based system. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.
