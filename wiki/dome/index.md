@@ -8,4 +8,5 @@
 
 # Content
 
-* [Immersive content](immersive-content.md) - Simulator environments, the pilot deck's experiences, and the program pillars on the public site.
+* [Immersive content](immersive-content.md) - Simulator environments, the pilot deck's experiences, the public-site pillars, and the proposed field-guide formats.
+* [Experience design field guide](experience-design.md) - Proposed November 2026 taxonomy of dome formats, primitives, and phone participation. It does not replace the projector decision for version 1.

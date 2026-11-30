@@ -4,7 +4,7 @@ title: Projection and AV cost tiers
 description: Version 1 is a projector system by Owen's 2026-11-25 decision. Planning estimates for a liner and projectors; LED remains a later option.
 status: draft
 tags: [ecodome, dome, projection, av]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-23T00:00:00Z"
 sources:
   - id: feasibility
@@ -22,6 +22,12 @@ sources:
   - id: v1-projector
     resource: /sources/owner-decision-v1-projector.md
     title: Version 1 projector decision
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
+  - id: experience-guide
+    resource: /sources/experience-design-guide.md
+    title: Experience design field guide
 ---
 
 # Why the study wants a liner
@@ -33,6 +39,8 @@ The [feasibility research](../sources/feasibility-research.md) says a picture pr
 On 2026-11-25, Owen, the project owner, confirmed that the first version of the EcoDome will be a projector-based system. That is the decided approach for version 1. The note is the [owner decision](../sources/owner-decision-v1-projector.md).[^v1-projector]
 
 LED and OLED panels stay a possible later upgrade, including as a candidate for a final build. The November 25 decision does not select them for version 1, and it does not adopt a vendor, a projector count, or a dollar figure. How well projection works on a sunny day is still open. See [open questions](../questions/open-questions.md).
+
+The homepage was read again on 2026-11-30 and still says LED panel.[^official-reread] After the decision, Owen published an [experience field guide](experience-design.md) that says the Charlottesville display architecture is not assumed finalized. Its technical baseline includes agreeing projection or LED mapping with the venue operator. The same page says a conventional hemispherical projection display has one shared viewpoint, and it says the guide is not a verified project commitment. Those sentences do not withdraw the November 25 decision. The guide's label "V1" is a phone-control stage, not this display choice.[^experience-guide]
 
 Older wordings stay beside that decision. The [official site](../sources/official-site.md) says LED panel. The [geometry page](geometry.md) keeps the deck's projection package and that LED wording on the record. The estimates below are the study's planning figures for a projection system. They are not a quote, and the decision does not adopt them.
 
@@ -80,3 +88,5 @@ Content is described as a recurring cost. One example: Loch Ness Productions pri
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
 [^v1-projector]: Version 1 projector decision
+[^official-reread]: Official site, re-read 2026-11-30
+[^experience-guide]: Experience design field guide

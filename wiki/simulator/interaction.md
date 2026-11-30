@@ -4,12 +4,15 @@ title: Viewer interaction
 description: Touch navigation, view modes, and browser control requirements.
 status: draft
 tags: [ecodome, simulator, interaction]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T13:10:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-05-23T00:00:00Z"
 sources:
   - id: ears-spec
     resource: /sources/ears-spec.md
     title: EARS requirements specification
+  - id: experience-guide
+    resource: /sources/experience-design-guide.md
+    title: Experience design field guide
 ---
 
 # Requirements
@@ -27,4 +30,7 @@ These ECD-INT requirements are from the [EARS specification](../sources/ears-spe
 
 Cutaway rendering is also ECD-GEO-004 on the [geometry page](../dome/geometry.md). AR launch from these controls is specified on the [AR page](augmented-reality.md).
 
+Audience phones as controllers for a future show are a different proposal. The [experience field guide](../dome/experience-design.md) sketches bring-your-own-device participation for the dome itself. Those notes are not amendments to this table.[^experience-guide]
+
 [^ears-spec]: EARS requirements specification
+[^experience-guide]: Experience design field guide

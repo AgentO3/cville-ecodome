@@ -23,5 +23,10 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `coco-tracker-update-2026-11-25.md` | Paraphrase of Coco's November 25, 2026 tracker update to Owen. The Tom Tom letter of support is the only item described as received. |
 | `owner-decision-v1-projector-2026-11-25.md` | Owen's November 25, 2026 decision that the first EcoDome version is a projector-based system. |
 | `coco-linkedin-holiday-2026-11-25.md` | Coco's November 25, 2026 LinkedIn note to the Fellowship of the Dome, from the EcoDome profile cocolata-ecodome. The typo "here'a" was corrected to "here's". Presentation and Discord URLs were not supplied. |
+| `ecodome-official-site-2026-11-30.md` | Paraphrase of the homepage at ecodomecville.com, accessed 2026-11-30. It matches the November 23 reading, including the LED-panel sentence. A quotation, an email address, and a surname were left out. |
+| `cocolata-founding-members-2026-11-30.md` | Search-index text of the Founding Stone Circle page, checked 2026-11-30. The live URL redirected off the project host. Marketing sentences were not copied. |
+| `eventbrite-three-notchd-2025-03-09.md` | Paraphrase of the completed March 9, 2025 Eventbrite listing for a gathering at Three Notch'd. The organizer's name, the street address, and promotional sentences were left out. |
+| `ix-art-park-about-2026-11-30.md` | Paraphrase of the IX Art Park about page, accessed 2026-11-30. Phone, email, street address, EIN, board and staff names, and the mill history were left out. |
+| `experience-design-field-guide-2026-11-30.md` | Paraphrase of the experience design field guide in `site/assets/experience-guide.html`, read 2026-11-30. The HTML file stays where it was published. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.

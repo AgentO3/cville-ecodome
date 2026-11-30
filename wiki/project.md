@@ -1,10 +1,10 @@
 ---
 type: Project
 title: EcoDome Charlottesville
-description: Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, and a 2026 feasibility study.
+description: Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, a 2026 feasibility study, and a November 2026 experience field guide.
 status: draft
 tags: [ecodome, charlottesville]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T16:10:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -34,13 +34,21 @@ sources:
   - id: holiday-message
     resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
+  - id: experience-guide
+    resource: /sources/experience-design-guide.md
+    title: Experience design field guide
 ---
 
 # Summary
 
-EcoDome is a proposed immersive venue in Charlottesville, Virginia. The [official site](sources/official-site.md), read on 2026-11-23, uses the line "ECODOME: COMING TO CVILLE" and calls it a multipurpose edutainment venue: a 50-foot LED-panel dome designed to fit 250 people, with workshops, education, cultural events, and a sustainability vision.[^official-site]
+EcoDome is a proposed immersive venue in Charlottesville, Virginia. The [official site](sources/official-site.md), read on 2026-11-23 and again on 2026-11-30, uses the line "ECODOME: COMING TO CVILLE" and calls it a multipurpose edutainment venue: a 50-foot LED-panel dome designed to fit 250 people, with workshops, education, cultural events, and a sustainability vision. The second reading did not change that LED sentence.[^official-site][^official-reread]
 
 On 2026-11-25, Owen confirmed that version 1 will be a projector-based system. The official site's LED-panel wording stays on the record as the public page's language. LED remains a possible later upgrade. The decision is on the [projection page](dome/projection-and-av.md).[^v1-projector]
+
+A November 2026 [experience field guide](dome/experience-design.md), published on the repository site, proposes formats, primitives, and phone participation for shows inside a dome. The page says it is a working concept, not a verified commitment, and it still treats the Charlottesville display architecture as not finalized. It does not replace the projector decision. Its label "V1" means a first phone-control stage, not version 1 of the building.[^experience-guide]
 
 The [AI Explorers deck](sources/ai-explorers-deck.md) describes a temporary dome as the first experiment. An April 2027 pilot would be used to judge community demand and the requirements for a lasting venue. The public site does not mention that pilot. The two framings are kept side by side.[^explorers-deck]
 
@@ -69,7 +77,7 @@ First names and roles only.
 
 # Where to go next
 
-The pilot's proposed money and sponsor terms are on the [budget page](pilot/budget-and-sponsorship.md). The study's separate capital and profit estimates are on the [financial model](business/financial-model.md). The case the deck makes for a fulldome is [why a dome](evidence/why-a-dome.md). Community preferences about funding sit beside the public donation and membership language on the [values page](community/values.md). Unsettled items are collected as [open questions](questions/open-questions.md).
+The pilot's proposed money and sponsor terms are on the [budget page](pilot/budget-and-sponsorship.md). The study's separate capital and profit estimates are on the [financial model](business/financial-model.md). The case the deck makes for a fulldome is [why a dome](evidence/why-a-dome.md). Community preferences about funding sit beside the public donation, membership, and founding-circle language on the [values page](community/values.md). Show design proposed after the pilot deck is the [experience field guide](dome/experience-design.md). A past gathering at Three Notch'd is the [March 2025 listing](community/three-notchd-gathering.md), filed separately from the unconfirmed pilot site. Unsettled items are collected as [open questions](questions/open-questions.md).
 
 [^explorers-deck]: AI Explorers presentation
 [^community-context]: Community context notes
@@ -80,3 +88,5 @@ The pilot's proposed money and sponsor terms are on the [budget page](pilot/budg
 [^feasibility]: Feasibility research, November 2026
 [^v1-projector]: Version 1 projector decision
 [^holiday-message]: Holiday message, November 25
+[^official-reread]: Official site, re-read 2026-11-30
+[^experience-guide]: Experience design field guide

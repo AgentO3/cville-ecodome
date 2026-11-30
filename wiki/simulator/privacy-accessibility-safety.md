@@ -4,12 +4,15 @@ title: Privacy, accessibility, and safety
 description: HTTPS, camera privacy, placement safety, and accessibility requirements.
 status: draft
 tags: [ecodome, simulator, privacy, accessibility, safety]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T13:10:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-05-23T00:00:00Z"
 sources:
   - id: ears-spec
     resource: /sources/ears-spec.md
     title: EARS requirements specification
+  - id: experience-guide
+    resource: /sources/experience-design-guide.md
+    title: Experience design field guide
 ---
 
 # Requirements
@@ -27,4 +30,7 @@ These ECD-SEC and ECD-ACC requirements are from the [EARS specification](../sour
 
 The specification's definition of done includes camera privacy, HTTPS, and the full-scale safeguard. That checklist is on the [acceptance page](acceptance-and-delivery.md).
 
+The [experience field guide](../dome/experience-design.md) asks for a separate set of show-client practices: ephemeral session identifiers, no covert recording, and agents limited by an authorization and a budget. Those sentences are a proposal for audience phones. They do not change the ECD-SEC or ECD-ACC rows above.[^experience-guide]
+
 [^ears-spec]: EARS requirements specification
+[^experience-guide]: Experience design field guide

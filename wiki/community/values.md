@@ -1,10 +1,10 @@
 ---
 type: Value
 title: Community values and funding
-description: Independence preference, set beside sponsorship, donations, and a membership campaign.
+description: Independence preference, set beside sponsorship, donations, a membership campaign, and a $5,000 founding-circle offer.
 status: draft
 tags: [ecodome, community, governance]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T16:45:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: community-context
@@ -22,6 +22,12 @@ sources:
   - id: alignable
     resource: /sources/alignable-listing.md
     title: Alignable listing
+  - id: founding-members
+    resource: /sources/founding-members.md
+    title: Founding Stone Circle page
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
 ---
 
 # Preference recorded in the notes
@@ -36,9 +42,10 @@ The [AI Explorers deck](../sources/ai-explorers-deck.md) asks sponsors to help f
 
 These are separate pages, not a single plan.
 
-- The [official site](../sources/official-site.md), read on 2026-11-23, invites people to become a founding member, donate, or spread the word. It does not print the $175,000 figure.[^official-site]
+- The [official site](../sources/official-site.md), read on 2026-11-23 and again on 2026-11-30, invites people to become a founding member, donate, or spread the word. It does not print the $175,000 figure or a membership price.[^official-site][^official-reread]
 - The April 10, 2025 interview describes a community membership campaign as the way the project was then raising money, and describes that campaign as backed by the City of Charlottesville. That is the founder's account at that date, not a filed grant or ordinance.[^interview]
 - The [Alignable listing](../sources/alignable-listing.md) lists founding circle memberships, investment and membership opportunities, corporate sponsorships, and renewable-energy partnerships among 23 offerings. It does not give amounts.[^alignable]
+- A studio page indexed as Founding Stone Circle states a one-time $5,000 contribution for a lifetime membership, priority access, ceremony invitations, a wall listing, and early access to community programming sessions. It describes placing a stone where the dome will rise and does not name a parcel or a date. On 2026-11-30 the live URL redirected away from the project host, and the retrieved text stopped before any further contribution steps. The paraphrase is the [founding-members note](../sources/founding-members.md).[^founding-members]
 
 The [organization page](../organization/ecodome-cville-llc.md) names Ecodome Cville, LLC and Ecodome Foundation. It does not say which of them would receive a donation or a sponsorship.
 
@@ -51,3 +58,5 @@ The same public pages describe sustainability as part of the project: renewable 
 [^official-site]: Official site
 [^interview]: CanvasRebel founder interview
 [^alignable]: Alignable listing
+[^founding-members]: Founding Stone Circle page
+[^official-reread]: Official site, re-read 2026-11-30

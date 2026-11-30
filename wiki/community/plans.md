@@ -30,6 +30,8 @@ The [April 2027 pilot](../pilot/april-2027.md) is a proposed public showcase, no
 
 The video jam's date is 2026-11-23. No source filed after the notes reports whether that jam happened. The [questions page](../questions/open-questions.md) records the gap.
 
+An earlier public gathering, already completed, is the [Three Notch'd gathering](three-notchd-gathering.md) on March 9, 2025. It is not this cadence.
+
 A different gathering is in the Discord screenshots: a community meeting the evening of November 23 at 6:30 PM, which Cocolata8 asked to record. No recording is filed. The paraphrase, the cohort whiteboard, and the Reality Hack proposal are on the [November 23-24 Discord notes](discord-nov-23-24.md).[^discord-general]
 
 [^community-context]: Community context notes

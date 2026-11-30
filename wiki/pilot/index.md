@@ -7,4 +7,4 @@
 
 # Funding
 
-* [Pilot budget and sponsorship](budget-and-sponsorship.md) - Proposed $175,000 pilot goal, set beside public asks to donate and join as a member.
+* [Pilot budget and sponsorship](budget-and-sponsorship.md) - Proposed $175,000 pilot goal, set beside donations, membership language, and a $5,000 founding-circle offer.

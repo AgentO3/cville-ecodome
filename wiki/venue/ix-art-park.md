@@ -4,7 +4,7 @@ title: IX Art Park
 description: Charlottesville art park named in the notes; its own site does not mention EcoDome, and the pilot site is unconfirmed.
 status: draft
 tags: [ecodome, venue, charlottesville]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-03-01T00:00:00Z"
 sources:
   - id: community-context
@@ -22,6 +22,12 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: ix-about
+    resource: /sources/ix-art-park-about.md
+    title: IX Art Park about page
+  - id: event-listing
+    resource: /sources/three-notchd-gathering.md
+    title: Three Notch'd gathering listing
 ---
 
 # What the project sources say
@@ -40,6 +46,10 @@ Read on 2026-11-23, the [park's home and rentals pages](../sources/ix-art-park-w
 
 Those pages do not mention EcoDome, a 50-foot dome, or a partnership with this project. Phone, email, and the street address were not copied. A platform of that size is large enough to matter in a later site study. It is not a booking.
 
+The [about page](../sources/ix-art-park-about.md), read on 2026-11-30, still does not mention EcoDome. It says The Looking Glass shares its building with the North American Sake Brewery & Restaurant and Three Notch'd Craft Kitchen & Brewery. It prints museum hours: closed Monday through Wednesday; Thursday 5 to 8 PM, except third Thursdays for a House Music series; Friday 6 to 10 PM; Saturday 10 AM to 6 PM; Sunday 12 to 5 PM. It also lists a free Community Day, Arts from Underground, and Art Mix at IX on the first Thursday or Friday of the month. The outdoor park is still described as free and open daily. Board and staff names, phone, email, street address, and EIN were not copied.[^ix-about]
+
+A completed gathering on March 9, 2025 was listed at Three Notch'd at IX. That places the gathering in this complex. It is not a booking of the park for the dome. The listing is the [Three Notch'd gathering](../community/three-notchd-gathering.md).[^event-listing]
+
 # A geodesic dome that is not EcoDome
 
 A [C-VILLE Weekly article](../sources/ix-nest-2016.md) dated August 24, 2016 describes an IX exhibit called Nest, built over a geodesic dome that had been at Burning Man. The article does not mention EcoDome, does not call the dome vegetative, and does not give a diameter. The 2026 park pages above do not mention Nest. Whether that structure is still in the courtyard is an [open question](../questions/open-questions.md). It is not the proposed 50-foot venue.[^nest-2016]
@@ -53,3 +63,5 @@ A [C-VILLE Weekly article](../sources/ix-nest-2016.md) dated August 24, 2016 des
 [^ix-website]: IX Art Park website
 [^nest-2016]: IX Nest exhibit, 2016
 [^coco-tracker]: Coco tracker update, November 25
+[^ix-about]: IX Art Park about page
+[^event-listing]: Three Notch'd gathering listing

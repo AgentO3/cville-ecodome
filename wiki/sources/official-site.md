@@ -5,7 +5,7 @@ description: Paraphrase of the EcoDome Charlottesville homepage, accessed Novemb
 status: draft
 tags: [ecodome, source, website]
 resource: https://ecodomecville.com/
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T16:45:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: official-file
@@ -15,11 +15,20 @@ sources:
   - id: official-url
     resource: https://ecodomecville.com/
     title: EcoDome Charlottesville homepage
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
 ---
 
 # What was filed
 
 The homepage at <https://ecodomecville.com/>, read on 2026-11-23. The filed paraphrase is [ecodome-official-site-2026-11-23.md](../../raw/ecodome-official-site-2026-11-23.md). A personal quotation, an email address, a surname, a linked personal studio page, and a linked web form were not carried into concept pages.[^official-file][^official-url]
+
+# Later reading
+
+The homepage was read again on 2026-11-30. That paraphrase is [Official site, re-read 2026-11-30](official-site-2026-11-30.md). The LED-panel sentence was still there.[^official-reread]
+
+# What the November 23 page said
 
 The page headline is "ECODOME: COMING TO CVILLE." It describes a multipurpose edutainment venue and a 50-foot LED-panel dome for 250 people. It names six program areas, a sustainability vision, and three ways to take part: founding member, donation, and spreading the word. It does not print a street address, a host venue, an opening date, the April 2027 pilot, Tom Tom, or a fundraising total.
 
@@ -35,3 +44,4 @@ The page headline is "ECODOME: COMING TO CVILLE." It describes a multipurpose ed
 
 [^official-file]: EcoDome Charlottesville official site, accessed 2026-11-23
 [^official-url]: EcoDome Charlottesville homepage
+[^official-reread]: Official site, re-read 2026-11-30

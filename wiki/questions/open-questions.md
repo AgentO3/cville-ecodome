@@ -4,7 +4,7 @@ title: Open questions and leads
 description: Unresolved site, design, funding, organization, and program questions, plus named leads.
 status: draft
 tags: [ecodome, questions]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -58,6 +58,21 @@ sources:
   - id: holiday-message
     resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
+  - id: experience-guide
+    resource: /sources/experience-design-guide.md
+    title: Experience design field guide
+  - id: founding-members
+    resource: /sources/founding-members.md
+    title: Founding Stone Circle page
+  - id: event-listing
+    resource: /sources/three-notchd-gathering.md
+    title: Three Notch'd gathering listing
+  - id: ix-about
+    resource: /sources/ix-art-park-about.md
+    title: IX Art Park about page
 ---
 
 # Site and structure
@@ -111,10 +126,14 @@ sources:
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
 - What "now nationally" means in Coco's November 25 LinkedIn note is not defined. No tour, chapter, or national partner is named. The public site and the deck still describe a Charlottesville project.[^holiday-message]
 - The holiday note linked a presentation and Discord, and those URLs were not supplied.[^holiday-message]
+- The homepage, read again on 2026-11-30, still describes a 50-foot LED-panel dome. That reading does not withdraw the version-1 projector decision. Whether the public page will be revised to match the decision is open.[^official-reread]
+- The [experience field guide](../dome/experience-design.md), published after that decision, says the Charlottesville display architecture is not assumed finalized and lists projection or LED mapping as something to agree with the operator. The guide says it is not a verified commitment. Its phone-roadmap label "V1" means join-and-choose controls, a different sequence from the projector decision.[^experience-guide]
+- A search-index copy of the studio founding-members page offers a one-time $5,000 Founding Stone Circle lifetime membership. On 2026-11-30 the live URL redirected away from the project host, and the retrieved text stopped before any further contribution steps. Whether that offer is still open, and whether other amounts exist, is not confirmed. See [values](../community/values.md).[^founding-members]
+- On March 9, 2025 a free one-hour gathering at Three Notch'd at IX said attendees would hear where EcoDome will rise. The listing does not record what was announced. The about page places Three Notch'd in the Looking Glass building and still does not mention EcoDome. Later 2026 sources still say the pilot site is unconfirmed. See the [gathering page](../community/three-notchd-gathering.md).[^event-listing][^ix-about]
 
 # Resolved for version 1
 
-- Display technology for version 1 is resolved. On 2026-11-25, Owen, the project owner, confirmed the first version will be a projector-based system. The same day, Coco stated the April plan as a temporary 50-foot projection dome and LED as the longer-term vision. LED or OLED panels remain a possible later upgrade. Older figures stay side by side and are not withdrawn: the study's path is multi-projector 360-degree projection, the official site says LED panel, the deck proposes a Pacific Domes projection package, and the November 23 Discord note recorded projection for a proof of concept and LED for a final build. The decision does not pick a projector count or a budget, and it is not a purchase. See [projection and AV](../dome/projection-and-av.md).[^v1-projector][^feasibility][^discord-general][^coco-tracker]
+- Display technology for version 1 is resolved. On 2026-11-25, Owen, the project owner, confirmed the first version will be a projector-based system. The same day, Coco stated the April plan as a temporary 50-foot projection dome and LED as the longer-term vision. LED or OLED panels remain a possible later upgrade. Older figures stay side by side and are not withdrawn: the study's path is multi-projector 360-degree projection, the official site says LED panel, the deck proposes a Pacific Domes projection package, and the November 23 Discord note recorded projection for a proof of concept and LED for a final build. A field guide published later still says the display architecture is not assumed finalized, and the homepage re-read on 2026-11-30 still says LED panel. Neither text reverses this decision. The decision does not pick a projector count or a budget, and it is not a purchase. See [projection and AV](../dome/projection-and-av.md).[^v1-projector][^feasibility][^discord-general][^coco-tracker][^experience-guide][^official-reread]
 
 [^ears-spec]: EARS requirements specification
 [^community-context]: Community context notes
@@ -133,3 +152,8 @@ sources:
 [^coco-tracker]: Coco tracker update, November 25
 [^v1-projector]: Version 1 projector decision
 [^holiday-message]: Holiday message, November 25
+[^official-reread]: Official site, re-read 2026-11-30
+[^experience-guide]: Experience design field guide
+[^founding-members]: Founding Stone Circle page
+[^event-listing]: Three Notch'd gathering listing
+[^ix-about]: IX Art Park about page
