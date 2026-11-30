@@ -19,3 +19,8 @@
 * [Coco tracker update, November 25](coco-tracker-update.md) - Paraphrase of Coco's November 25, 2026 tracker update to Owen, including a Tom Tom letter of support.
 * [Version 1 projector decision](owner-decision-v1-projector.md) - Owen's November 25, 2026 decision that the first EcoDome version is a projector-based system.
 * [Holiday message, November 25](coco-linkedin-holiday.md) - Coco's November 25, 2026 LinkedIn note to the Fellowship of the Dome, with a shareable blurb and three asks.
+* [Official site, re-read 2026-11-30](official-site-2026-11-30.md) - Paraphrase of the EcoDome Charlottesville homepage, accessed November 30, 2026, confirming the November 23 reading.
+* [Founding Stone Circle page](founding-members.md) - Indexed text of the studio founding-members page, a $5,000 lifetime offer, retrieved November 30, 2026 after the live URL redirected away.
+* [Three Notch'd gathering listing](three-notchd-gathering.md) - Paraphrase of a completed free Eventbrite listing for a one-hour EcoDome gathering on March 9, 2025.
+* [IX Art Park about page](ix-art-park-about.md) - Paraphrase of the IX Art Park about page, accessed November 30, 2026.
+* [Experience design field guide](experience-design-guide.md) - Paraphrase of the November 2026 experience-design field guide published with the repository.

@@ -4,7 +4,7 @@ title: Dome geometry
 description: Nominal 50-foot size. Version 1 is projector-based; the public site's LED-panel wording stays on the record.
 status: draft
 tags: [ecodome, dome, geometry]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T15:45:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-03-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -31,6 +31,9 @@ sources:
   - id: v1-projector
     resource: /sources/owner-decision-v1-projector.md
     title: Version 1 projector decision
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
 ---
 
 # Nominal size
@@ -57,7 +60,7 @@ Later and earlier public pages use the 50-foot and 250-person figures without th
 
 | Wording | Where it appears |
 | --- | --- |
-| 50-foot LED-panel dome designed to fit 250 people | [Official site](../sources/official-site.md), read 2026-11-23[^official-site] |
+| 50-foot LED-panel dome designed to fit 250 people | [Official site](../sources/official-site.md), read 2026-11-23 and again 2026-11-30[^official-site][^official-reread] |
 | 50-foot interactive dome for gatherings of up to 250 people | Founder interview, April 10, 2025[^interview] |
 | Pacific Domes 50-foot suspended projection package; 175 seated and 250 standing, both proposed | Pilot deck[^explorers-deck] |
 | 50-foot hemisphere, about 250 people, hemispherical video dome | Community notes[^community-context] |
@@ -65,7 +68,7 @@ Later and earlier public pages use the 50-foot and 250-person figures without th
 
 A [feasibility study](../sources/feasibility-research.md) provided by the project team adds a third display wording and a wider capacity range. It describes multi-projector 360-degree projection onto a liner, not an LED panel, and it quotes other operators at about 150 to 200 seated and 260 to 300 standing. It also says the fire official sets the real load, and that a projection layout holds fewer people than a brochure. Floor area in that study is about 1,905 to 1,962 square feet, and apex height is about 25 feet, which matches the hemisphere height in feet on this page. A frame and cover are described as available to purchase, without liner or AV. None of that is a purchase. Hardware prices are on [dome hardware](hardware.md).[^feasibility]
 
-On 2026-11-25, Owen confirmed that version 1 will be a projector-based system. The table above still records the older wordings, including the official site's LED-panel line. LED remains a possible later upgrade. The decision does not say a Pacific Domes package has been purchased, and it does not specify an LED-panel system. [Site options](../venue/site-options.md) still records that no place for the structure is chosen. The version-1 display decision, and what it leaves open, is on the [questions page](../questions/open-questions.md) and the [projection page](projection-and-av.md).[^v1-projector]
+On 2026-11-25, Owen confirmed that version 1 will be a projector-based system. The table above still records the older wordings, including the official site's LED-panel line. A re-read on 2026-11-30 found that LED sentence unchanged.[^official-reread] LED remains a possible later upgrade. The decision does not say a Pacific Domes package has been purchased, and it does not specify an LED-panel system. [Site options](../venue/site-options.md) still records that no place for the structure is chosen. The version-1 display decision, and what it leaves open, is on the [questions page](../questions/open-questions.md) and the [projection page](projection-and-av.md).[^v1-projector]
 
 # Pacific Domes brochure, retrieved 2026-11-25
 
@@ -112,3 +115,4 @@ The Pacific Domes openings are not yet written into those requirements. The [spa
 [^feasibility]: Feasibility research, November 2026
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^v1-projector]: Version 1 projector decision
+[^official-reread]: Official site, re-read 2026-11-30

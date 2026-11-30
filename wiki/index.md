@@ -8,7 +8,7 @@ OKF v0.2 bundle for the EcoDome Charlottesville project. Read a section index be
 
 # Project
 
-* [EcoDome Charlottesville](project.md) - Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, and a 2026 feasibility study.
+* [EcoDome Charlottesville](project.md) - Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, a 2026 feasibility study, and a November 2026 experience field guide.
 
 # Organization
 

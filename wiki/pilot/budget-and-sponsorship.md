@@ -1,10 +1,10 @@
 ---
 type: Budget
 title: Pilot budget and sponsorship
-description: Proposed $175,000 pilot goal, set beside public asks to donate and join as a member.
+description: Proposed $175,000 pilot goal, set beside donations, membership language, and a $5,000 founding-circle offer.
 status: draft
 tags: [ecodome, pilot, budget, sponsorship]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -37,6 +37,12 @@ sources:
   - id: holiday-message
     resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
+  - id: founding-members
+    resource: /sources/founding-members.md
+    title: Founding Stone Circle page
+  - id: official-reread
+    resource: /sources/official-site-2026-11-30.md
+    title: Official site, re-read 2026-11-30
 ---
 
 # Goal
@@ -87,9 +93,10 @@ The showcase these figures belong to is the [April 2027 pilot](april-2027.md).
 
 The $175,000 allocation is the deck's proposal. Other public pages use different words and do not cite that total.
 
-- The [official site](../sources/official-site.md) invites founding members and donations. It does not mention April 2027 or $175,000.[^official-site]
+- The [official site](../sources/official-site.md) invites founding members and donations. A re-read on 2026-11-30 still does not mention April 2027, $175,000, or a membership price.[^official-site][^official-reread]
 - The April 10, 2025 interview describes a community membership campaign, and describes it as backed by the City of Charlottesville. No amount is stated.[^interview]
 - The [Alignable listing](../sources/alignable-listing.md) lists founding circle memberships, investment and membership opportunities, and corporate sponsorships. No amounts are stated.[^alignable]
+- The studio Founding Stone Circle page, as indexed on 2026-11-30, states one amount: $5,000 once, for a lifetime membership and the benefits on the [values page](../community/values.md). It does not say that sum is a share of the $175,000 pilot, and the live URL no longer served the page. No second tier was in the retrieved text.[^founding-members]
 
 The insurance-and-permits line above is a planning number. No source records a permit application or a paid fee. The [values page](../community/values.md) is where the community's independence preference is kept next to these asks.
 
@@ -109,3 +116,5 @@ The [Pacific Domes 50-foot brochure](../sources/pacific-domes-50ft-brochure.md) 
 [^coco-tracker]: Coco tracker update, November 25
 [^v1-projector]: Version 1 projector decision
 [^holiday-message]: Holiday message, November 25
+[^founding-members]: Founding Stone Circle page
+[^official-reread]: Official site, re-read 2026-11-30

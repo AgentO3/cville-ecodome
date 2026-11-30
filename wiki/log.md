@@ -1,5 +1,15 @@
 # Directory Update Log
 
+## 2026-11-30
+
+* **Ingest**: Filed a paraphrase of the experience design field guide Owen published on main (three commits, evening of 2026-11-29 Eastern). Recorded eight formats, ten primitives, a phone-participation sketch, and the page's own statement that it is not a verified commitment. Left the November 25 projector decision in place. The guide's "V1" is a phone-feature stage, not that decision.
+* **Ingest**: Re-read the EcoDome homepage on 2026-11-30. The 50-foot LED-panel sentence and the six program areas match the November 23 paraphrase. A quotation, an email address, and a surname were left out. The LED wording was not overwritten.
+* **Ingest**: Filed the search-index text of the studio Founding Stone Circle page. It offers a one-time $5,000 lifetime membership. On 2026-11-30 the live URL redirected off the project host, and no archive copy was found. The retrieved text stops before further contribution steps.
+* **Ingest**: Filed a paraphrase of the completed free Eventbrite listing for a one-hour gathering on March 9, 2025 at Three Notch'd at IX. The organizer's name, the street address, and promotional sentences were left out. The listing promises a site update and does not record one.
+* **Ingest**: Filed a paraphrase of the IX Art Park about page. Recorded Looking Glass hours and that Three Notch'd shares that building. Phone, email, street address, EIN, board and staff names, and the mill history were left out. The page does not mention EcoDome.
+* **Lint**: Re-read the April 10, 2025 CanvasRebel interview. Project claims match the filed paraphrase, so no new concept text was added. Discord was not readable this week; the November 23 video jam still has no outcome. No `stale_after` instant had passed. The field guide's "display not finalized" line and the homepage's LED line stay beside the projector decision.
+* **Update**: Opened the field-guide and Three Notch'd gathering concepts and cross-linked them from the project, dome, venue, budget, values, simulator, and question pages.
+
 ## 2026-11-25
 
 * **Ingest**: Filed a paraphrase of Coco's November 25 tracker update to Owen. Recorded a received Tom Tom letter of support, an IX meeting that is not a booking, Hackadome planning with dates still open, unbooked Pacific Domes and James options, and $175,000 as a working budget figure.
