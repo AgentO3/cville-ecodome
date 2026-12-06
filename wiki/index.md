@@ -62,6 +62,10 @@ OKF v0.2 bundle for the EcoDome Charlottesville project. Read a section index be
 
 * [Community](community/) - Values, funding, and gathering plans.
 
+# Hackathon
+
+* [Hackathon](hackathon/) - Plans from the December Hackadome channel for sessions before Tom Tom, still draft.
+
 # Questions
 
 * [Questions](questions/) - Gaps and leads still open in the sources.

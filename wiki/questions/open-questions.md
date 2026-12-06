@@ -4,7 +4,7 @@ title: Open questions and leads
 description: Unresolved site, design, funding, organization, and program questions, plus named leads.
 status: draft
 tags: [ecodome, questions]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:50:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -73,6 +73,9 @@ sources:
   - id: ix-about
     resource: /sources/ix-art-park-about.md
     title: IX Art Park about page
+  - id: hackadome-discord
+    resource: /sources/hackadome-discord.md
+    title: Hackadome Discord, early December
 ---
 
 # Site and structure
@@ -124,6 +127,10 @@ sources:
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
 - [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Her LinkedIn note the same day also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
+- The December #hackadome plan is about two hours, with three tiers. Whether two hours is enough, which beginner toolchain to use, how an operator onboards dome masters, and how Shift's 360 prompting extends to fulldome are open. The [Hack the Dome Kit](../hackathon/hack-the-dome-kit.md) has not been reviewed. See the [hackathon section](../hackathon/format.md).[^hackadome-discord]
+- James's 40-by-36-foot inflatable and the Pacific Domes 50-foot brochure stay side by side. His custom-build guess of about $15,000 to $20,000 is uncertain and is not a quote. The inflatable is not for sale, and it is not booked. A test at a place associated with Kahlil is a proposal. See [testing and test dome](../hackathon/testing-and-test-dome.md).[^hackadome-discord]
+- A Monday virtual hangout was planned in #hackadome without a calendar date or a clock time. The December 8 noon Eastern meeting already on the [Tom Tom partner page](../pilot/tom-tom-partner-program.md) is a community-partner interest call. These notes do not say they are the same meeting.[^hackadome-discord]
+- [Dome Intelligence](../hackathon/dome-intelligence.md) is a December 4 sketch of a voice-controlled agent. It is not built. Running a local model on renewable energy is still uncertain.[^hackadome-discord]
 - What "now nationally" means in Coco's November 25 LinkedIn note is not defined. No tour, chapter, or national partner is named. The public site and the deck still describe a Charlottesville project.[^holiday-message]
 - The holiday note linked a presentation and Discord, and those URLs were not supplied.[^holiday-message]
 - The homepage, read again on 2026-11-30, still describes a 50-foot LED-panel dome. That reading does not withdraw the version-1 projector decision. Whether the public page will be revised to match the decision is open.[^official-reread]
@@ -157,3 +164,4 @@ sources:
 [^founding-members]: Founding Stone Circle page
 [^event-listing]: Three Notch'd gathering listing
 [^ix-about]: IX Art Park about page
+[^hackadome-discord]: Hackadome Discord, early December

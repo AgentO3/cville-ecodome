@@ -28,5 +28,6 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `eventbrite-three-notchd-2025-03-09.md` | Paraphrase of the completed March 9, 2025 Eventbrite listing for a gathering at Three Notch'd. The organizer's name, the street address, and promotional sentences were left out. |
 | `ix-art-park-about-2026-11-30.md` | Paraphrase of the IX Art Park about page, accessed 2026-11-30. Phone, email, street address, EIN, board and staff names, and the mill history were left out. |
 | `experience-design-field-guide-2026-11-30.md` | Paraphrase of the experience design field guide in `site/assets/experience-guide.html`, read 2026-11-30. The HTML file stays where it was published. |
+| `hackadome-discord-2026-12.md` | Paraphrase of Fellowship Discord #hackadome, November 30 to December 5, 2026. Contact details, an expiring attachment address, and a private notebook address were left out. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.
