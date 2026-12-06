@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-06
+
+* **Ingest**: Filed a paraphrase of the December 1-5 Hackadome email thread. Recorded public roles, James's 40-by-36-foot inflatable beside the 50-foot rigid options, and left the Tom Tom choice open. Surnames, email addresses, and phone numbers were left out. An unsent draft reply was not filed.
+
 ## 2026-11-30
 
 * **Ingest**: Filed a paraphrase of the experience design field guide Owen published on main (three commits, evening of 2026-11-29 Eastern). Recorded eight formats, ten primitives, a phone-participation sketch, and the page's own statement that it is not a verified commitment. Left the November 25 projector decision in place. The guide's "V1" is a phone-feature stage, not that decision.

@@ -4,7 +4,7 @@ title: Dome hardware and benchmark prices
 description: Typical 50-foot geodesic specifications and published new-dome list prices, plus an available frame-and-cover offer.
 status: draft
 tags: [ecodome, dome, hardware]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:40:00Z" }
 stale_after: "2027-02-23T00:00:00Z"
 sources:
   - id: feasibility
@@ -16,6 +16,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: hackadome-email
+    resource: /sources/hackadome-2027-email.md
+    title: Hackadome 2027 email thread
 ---
 
 # Available offer
@@ -24,7 +27,17 @@ The [feasibility research](../sources/feasibility-research.md) says a frame and 
 
 That offer is not the same claim as the Pacific Domes package proposed on the [geometry page](geometry.md), and it is not a purchase.
 
-On 2026-11-25 Coco said conversations are underway with Pacific Domes, and that Kahlil connected the team with James about a dome, tech, and setup option. She described both as moved out of "not started" on the tracker. Neither is booked. James was already named in the community notes as someone who owns a dome; this update does not add a location, a model, or a price. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
+On 2026-11-25 Coco said conversations are underway with Pacific Domes, and that Kahlil connected the team with James about a dome, tech, and setup option. She described both as moved out of "not started" on the tracker. Neither is booked. James was already named in the community notes as someone who owns a dome; that note did not add a size or a price. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
+
+On December 3, James described a 40-by-36-foot inflatable he owns. That is likely the same James, and the thread does not say so in those words. It is not a booking. The 50-foot rigid figures on this page stay beside it. Details are on [James's inflatable dome](james-inflatable.md).[^hackadome-email]
+
+| | James's inflatable, December 3 | Pacific Domes 50-foot brochure |
+| --- | --- | --- |
+| Size | 40 ft by 36 ft | 50 ft diameter, ceiling 24.5 ft |
+| Structure | Inflatable, no floor | Galvanized geodesic frame and a cover |
+| Setup he or the brochure states | About 4 to 6 hours, including video mapping | 14 hours with a crew of 4 |
+| People | About 100 on an open floor, no stage | 300 standing, 200 in rows, 170 buffet, 150 at rounds |
+| Weather he or the brochure states | Wind and rain limit it; velcro doors lose air | 100 mph with no snow; snow line printed separately |
 
 # Typical 50-foot specifications
 
@@ -68,3 +81,4 @@ The gap between the $54,000 blackout event dome and the $85,000 projection packa
 [^feasibility]: Feasibility research, November 2026
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
+[^hackadome-email]: Hackadome 2027 email thread

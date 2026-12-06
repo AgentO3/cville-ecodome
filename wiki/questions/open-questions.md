@@ -4,7 +4,7 @@ title: Open questions and leads
 description: Unresolved site, design, funding, organization, and program questions, plus named leads.
 status: draft
 tags: [ecodome, questions]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:40:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -73,6 +73,9 @@ sources:
   - id: ix-about
     resource: /sources/ix-art-park-about.md
     title: IX Art Park about page
+  - id: hackadome-email
+    resource: /sources/hackadome-2027-email.md
+    title: Hackadome 2027 email thread
 ---
 
 # Site and structure
@@ -106,7 +109,7 @@ sources:
 
 # Leads
 
-- James, described as a friend of Kahlil, owns a dome. No location or dome type is recorded. On November 25 Kahlil had connected the team with James about a dome, tech, and setup option. That conversation is not a booking.[^community-context][^coco-tracker]
+- James, described as a friend of Kahlil, owns a dome. No location or dome type is recorded in the November notes. On November 25 Kahlil had connected the team with James about a dome, tech, and setup option. That conversation is not a booking. On December 3 a James on the Hackadome thread described a 40-by-36-foot inflatable. That is likely the same person. The thread does not say so in those words, and the inflatable is not booked. See [James's inflatable dome](../dome/james-inflatable.md).[^community-context][^coco-tracker][^hackadome-email]
 - Kahlil recently bought dome-related equipment. The kind of equipment is not recorded.
 - The notes ask whether similar domes near Charlottesville can be toured. No tour is filed. The Nest geodesic dome, if it remains, is a park exhibit, not a 50-foot venue. Pacific Domes appears as a proposed package, not as a local room to visit. The feasibility study says it found no central Virginia company renting large geodesic event domes. See [competition](../competition/central-virginia.md).[^feasibility]
 - A frame and cover are described as available to purchase, without a liner or AV. Asking price, manufacturer, year, cover type, and flame certificate are not in the study.
@@ -124,6 +127,9 @@ sources:
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
 - [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Her LinkedIn note the same day also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
+- Whether Tom Tom uses James's inflatable or a rigid geodesic such as Pacific Domes is open. He asked for the event's scope and vision, including AI and interactive work rather than playback only. No answer is filed. Pricing was not set.[^hackadome-email]
+- James proposed a test setup at a place associated with Kahlil. On December 5 Kahlil proposed meeting in New York in the next couple of weeks, then optionally rehearsing at a place he called Big Hollow, weather permitting, or somewhere else. No date or site is fixed.[^hackadome-email]
+- Coco asked on December 1 what the group can start building with equipment it already has. No build list is filed.[^hackadome-email]
 - What "now nationally" means in Coco's November 25 LinkedIn note is not defined. No tour, chapter, or national partner is named. The public site and the deck still describe a Charlottesville project.[^holiday-message]
 - The holiday note linked a presentation and Discord, and those URLs were not supplied.[^holiday-message]
 - The homepage, read again on 2026-11-30, still describes a 50-foot LED-panel dome. That reading does not withdraw the version-1 projector decision. Whether the public page will be revised to match the decision is open.[^official-reread]
@@ -157,3 +163,4 @@ sources:
 [^founding-members]: Founding Stone Circle page
 [^event-listing]: Three Notch'd gathering listing
 [^ix-about]: IX Art Park about page
+[^hackadome-email]: Hackadome 2027 email thread
