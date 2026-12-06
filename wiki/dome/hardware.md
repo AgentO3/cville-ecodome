@@ -4,7 +4,7 @@ title: Dome hardware and benchmark prices
 description: Typical 50-foot geodesic specifications and published new-dome list prices, plus an available frame-and-cover offer.
 status: draft
 tags: [ecodome, dome, hardware]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:50:00Z" }
 stale_after: "2027-02-23T00:00:00Z"
 sources:
   - id: feasibility
@@ -16,6 +16,9 @@ sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: hackadome-discord
+    resource: /sources/hackadome-discord.md
+    title: Hackadome Discord, early December
 ---
 
 # Available offer
@@ -24,7 +27,9 @@ The [feasibility research](../sources/feasibility-research.md) says a frame and 
 
 That offer is not the same claim as the Pacific Domes package proposed on the [geometry page](geometry.md), and it is not a purchase.
 
-On 2026-11-25 Coco said conversations are underway with Pacific Domes, and that Kahlil connected the team with James about a dome, tech, and setup option. She described both as moved out of "not started" on the tracker. Neither is booked. James was already named in the community notes as someone who owns a dome; this update does not add a location, a model, or a price. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
+On 2026-11-25 Coco said conversations are underway with Pacific Domes, and that Kahlil connected the team with James about a dome, tech, and setup option. She described both as moved out of "not started" on the tracker. Neither is booked. James was already named in the community notes as someone who owns a dome; that note did not add a size or a price. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
+
+In #hackadome, December 1-5, James (handle Waking Dream) described a 40-by-36-foot inflatable: about 4 to 6 hours to set up, about the size he would rather use than moving a 50-foot dome on a whim, and not chosen over the 50-foot brochure on this page. The comparison is on [testing and test dome](../hackathon/testing-and-test-dome.md).[^hackadome-discord]
 
 # Typical 50-foot specifications
 
@@ -68,3 +73,4 @@ The gap between the $54,000 blackout event dome and the $85,000 projection packa
 [^feasibility]: Feasibility research, November 2026
 [^pacific-brochure]: Pacific Domes 50 ft brochure
 [^coco-tracker]: Coco tracker update, November 25
+[^hackadome-discord]: Hackadome Discord, early December

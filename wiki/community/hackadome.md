@@ -4,12 +4,15 @@ title: Hackadome
 description: Coco's November 25 sketch of a pre-festival build-and-test hackathon, with dates still open.
 status: draft
 tags: [ecodome, community, hackadome, pilot]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:50:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: coco-tracker
     resource: /sources/coco-tracker-update.md
     title: Coco tracker update, November 25
+  - id: hackadome-discord
+    resource: /sources/hackadome-discord.md
+    title: Hackadome Discord, early December
 ---
 
 # What Coco described
@@ -24,4 +27,9 @@ The [April 2027 pilot](../pilot/april-2027.md) already has a proposed pre-festiv
 
 She asked for a "Help build Hackadome" link near the top of the tracker. No URL was in the message.
 
+# December channel
+
+From November 30 through December 5, #hackadome discussed how to run the sessions. Owen described one or two hackathons of about two hours, three tiers, and a guide from zero to a version-1 dome experience. That operational plan is the [hackathon section](../hackathon/format.md). It does not replace this November sketch, and it does not decide the dates.[^hackadome-discord]
+
 [^coco-tracker]: Coco tracker update, November 25
+[^hackadome-discord]: Hackadome Discord, early December

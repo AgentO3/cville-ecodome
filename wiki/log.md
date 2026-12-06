@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-06
+
+* **Ingest**: Filed a paraphrase of Fellowship Discord #hackadome from November 30 to December 5. Opened a hackathon section for the two-hour plan, tiers, pipeline, test dome, kit, resources, and Dome Intelligence. Left the November Hackadome sketch in place. Contact details, an expiring attachment address, and a private notebook address were left out.
+
 ## 2026-11-30
 
 * **Ingest**: Filed a paraphrase of the experience design field guide Owen published on main (three commits, evening of 2026-11-29 Eastern). Recorded eight formats, ten primitives, a phone-participation sketch, and the page's own statement that it is not a verified commitment. Left the November 25 projector decision in place. The guide's "V1" is a phone-feature stage, not that decision.
