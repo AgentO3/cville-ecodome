@@ -4,7 +4,7 @@ title: EcoDome Charlottesville
 description: Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, a 2026 feasibility study, and a November 2026 experience field guide.
 status: draft
 tags: [ecodome, charlottesville]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:40:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -40,6 +40,9 @@ sources:
   - id: experience-guide
     resource: /sources/experience-design-guide.md
     title: Experience design field guide
+  - id: hackadome-email
+    resource: /sources/hackadome-2027-email.md
+    title: Hackadome 2027 email thread
 ---
 
 # Summary
@@ -73,7 +76,8 @@ First names and roles only.
 - Coco and Tina presented the dome at the Cville AI Explorers meetup in November 2026. Tina is an immersive installation and interactive sculpture artist. The deck credits creative direction to Tina and names Coco as founder and the person to talk with about sponsoring the pilot. The public site and an Alignable listing also present Coco as founder. The listing describes the founder as a tech entrepreneur and educator.[^community-context][^explorers-deck][^official-site][^alignable]
 - The April 2025 interview names Fred as lead designer and builder. A personal quotation from that interview was not copied.[^interview]
 - Kahlil published a [digital twin](prototypes/ix-art-park-twin.md). The deck also shows Coco and Kahlil exploring an [image-to-experience prototype](prototypes/image-to-experience.md).[^community-context][^explorers-deck]
-- Owen published [spatial-simulator builds](prototypes/ears-simulator.md) from the requirements specification, including an [outdoor full-scale AR demonstration](prototypes/outdoor-placement.md).[^community-context]
+- Owen published [spatial-simulator builds](prototypes/ears-simulator.md) from the requirements specification, including an [outdoor full-scale AR demonstration](prototypes/outdoor-placement.md).[^community-context] On December 1, Coco also described him as a lead of C'Ville AI Explorers, as the person who organized beCamp at the UVA School of Data Science, and as leading Hackadome in Charlottesville.[^hackadome-email]
+- Kahlil leads EcoDome tech in that same note. He started the portable-dome conversation, brought Coco to MIT Reality Hack, and introduced James. Nick set up the Fellowship Discord and, with Marc (handle MarcXR), built a winning MIT Reality Hack project. Shannon was on the thread. No further role for her was stated. James's dome is [the inflatable page](dome/james-inflatable.md).[^hackadome-email]
 
 # Where to go next
 
@@ -90,3 +94,4 @@ The pilot's proposed money and sponsor terms are on the [budget page](pilot/budg
 [^holiday-message]: Holiday message, November 25
 [^official-reread]: Official site, re-read 2026-11-30
 [^experience-guide]: Experience design field guide
+[^hackadome-email]: Hackadome 2027 email thread

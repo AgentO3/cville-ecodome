@@ -4,7 +4,7 @@ title: Projection and AV cost tiers
 description: Version 1 is a projector system by Owen's 2026-11-25 decision. Planning estimates for a liner and projectors; LED remains a later option.
 status: draft
 tags: [ecodome, dome, projection, av]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-06T12:40:00Z" }
 stale_after: "2027-02-23T00:00:00Z"
 sources:
   - id: feasibility
@@ -28,6 +28,9 @@ sources:
   - id: experience-guide
     resource: /sources/experience-design-guide.md
     title: Experience design field guide
+  - id: hackadome-email
+    resource: /sources/hackadome-2027-email.md
+    title: Hackadome 2027 email thread
 ---
 
 # Why the study wants a liner
@@ -60,6 +63,8 @@ That menu does not choose EcoDome's cover. It does not specify the study's negat
 
 The study says a 50-foot dome is too large for the single-projector fisheye kits used in small inflatable planetariums, which it sizes at up to about 6 meters. It says a 15-meter dome needs several laser projectors, edge-blended and warped. Its planning estimate is **5 to 6 laser projectors in the 10,000 to 16,000 lumen class**. It says the real count, brightness, and lenses must come from a dome projection design, not a brochure.
 
+On December 3 James described a different array for his 40-foot inflatable: six 5,000-lumen Panasonic projectors, chosen for durability and for being cheap to copy. That is not the study's 10,000-to-16,000-lumen laser estimate, and it is not the version-1 specification. See [James's inflatable dome](james-inflatable.md).[^hackadome-email]
+
 Reference points it records, not an EcoDome specification: Christie markets 15,750-lumen and 25,300-lumen lasers for mid-sized domes; Zeiss describes multi-channel fulldome layouts in which a "4K" system is roughly 12 to 15 million effective pixels; Blooloop publishes a rule of thumb of about 9 to 10 foot-lamberts for 2D; an Epson Pro L1755U 15,000-lumen rental-grade projector listed at $33,000 and has been seen near $22,400, since replaced by the 16,000-lumen EB-PU2216B, with lenses sold separately.
 
 # Capital tiers
@@ -90,3 +95,4 @@ Content is described as a recurring cost. One example: Loch Ness Productions pri
 [^v1-projector]: Version 1 projector decision
 [^official-reread]: Official site, re-read 2026-11-30
 [^experience-guide]: Experience design field guide
+[^hackadome-email]: Hackadome 2027 email thread

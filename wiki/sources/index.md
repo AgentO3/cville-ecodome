@@ -24,3 +24,4 @@
 * [Three Notch'd gathering listing](three-notchd-gathering.md) - Paraphrase of a completed free Eventbrite listing for a one-hour EcoDome gathering on March 9, 2025.
 * [IX Art Park about page](ix-art-park-about.md) - Paraphrase of the IX Art Park about page, accessed November 30, 2026.
 * [Experience design field guide](experience-design-guide.md) - Paraphrase of the November 2026 experience-design field guide published with the repository.
+* [Hackadome 2027 email thread](hackadome-2027-email.md) - Paraphrase of the December 1-5, 2026 Hackadome email thread, with surnames and contact details left out.
