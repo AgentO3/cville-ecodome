@@ -28,5 +28,7 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `eventbrite-three-notchd-2025-03-09.md` | Paraphrase of the completed March 9, 2025 Eventbrite listing for a gathering at Three Notch'd. The organizer's name, the street address, and promotional sentences were left out. |
 | `ix-art-park-about-2026-11-30.md` | Paraphrase of the IX Art Park about page, accessed 2026-11-30. Phone, email, street address, EIN, board and staff names, and the mill history were left out. |
 | `experience-design-field-guide-2026-11-30.md` | Paraphrase of the experience design field guide in `site/assets/experience-guide.html`, read 2026-11-30. The HTML file stays where it was published. |
+| `tom-tom-partner-program-2026-12-07.md` | Paraphrase of the Tom Tom community partner page, accessed 2026-12-07. The street address was left out. The December 8 interest meeting is not on the page. |
+| `great-mother-fest-2026-04.md` | Paraphrase of an April 9, 2026 press release, a fundraiser page, and the registration URL, read 2026-12-07. A quotation, a surname, a media contact, and an email address were left out. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.

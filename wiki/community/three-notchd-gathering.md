@@ -28,7 +28,7 @@ The [IX about page](../sources/ix-art-park-about.md), read on 2026-11-30, says T
 
 The [AI Explorers deck](../pilot/april-2027.md) and Coco's November 25 update still treat the pilot site as unconfirmed. A meeting with IX about April 2027 is not a booking. Those claims are on [site options](../venue/site-options.md). What, if anything, was said about a site on March 9, 2025 is an [open question](../questions/open-questions.md).
 
-This gathering is not the November 2026 community cadence on the [plans page](plans.md), and it is not [Hackadome](hackadome.md).
+This gathering is not the November 2026 community cadence on the [plans page](plans.md), and it is not [Hackadome](hackadome.md). A later announcement is the [Cville Great Mother Fest](great-mother-fest.md).
 
 [^event-listing]: Three Notch'd gathering listing
 [^ix-about]: IX Art Park about page

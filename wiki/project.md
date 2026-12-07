@@ -4,7 +4,7 @@ title: EcoDome Charlottesville
 description: Proposed Charlottesville immersive dome, from the public site, the pilot deck, the notes, the simulator specification, a 2026 feasibility study, and a November 2026 experience field guide.
 status: draft
 tags: [ecodome, charlottesville]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -40,6 +40,9 @@ sources:
   - id: experience-guide
     resource: /sources/experience-design-guide.md
     title: Experience design field guide
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # Summary
@@ -77,7 +80,7 @@ First names and roles only.
 
 # Where to go next
 
-The pilot's proposed money and sponsor terms are on the [budget page](pilot/budget-and-sponsorship.md). The study's separate capital and profit estimates are on the [financial model](business/financial-model.md). The case the deck makes for a fulldome is [why a dome](evidence/why-a-dome.md). Community preferences about funding sit beside the public donation, membership, and founding-circle language on the [values page](community/values.md). Show design proposed after the pilot deck is the [experience field guide](dome/experience-design.md). A past gathering at Three Notch'd is the [March 2025 listing](community/three-notchd-gathering.md), filed separately from the unconfirmed pilot site. Unsettled items are collected as [open questions](questions/open-questions.md).
+The pilot's proposed money and sponsor terms are on the [budget page](pilot/budget-and-sponsorship.md). The study's separate capital and profit estimates are on the [financial model](business/financial-model.md). The case the deck makes for a fulldome is [why a dome](evidence/why-a-dome.md). Community preferences about funding sit beside the public donation, membership, and founding-circle language on the [values page](community/values.md). Show design proposed after the pilot deck is the [experience field guide](dome/experience-design.md). A past gathering at Three Notch'd is the [March 2025 listing](community/three-notchd-gathering.md), filed separately from the unconfirmed pilot site. An April 14, 2026 announcement of a one-day gathering at IX Art Park is the [Cville Great Mother Fest](community/great-mother-fest.md). It does not confirm the pilot site.[^great-mother] Unsettled items are collected as [open questions](questions/open-questions.md).
 
 [^explorers-deck]: AI Explorers presentation
 [^community-context]: Community context notes
@@ -90,3 +93,4 @@ The pilot's proposed money and sponsor terms are on the [budget page](pilot/budg
 [^holiday-message]: Holiday message, November 25
 [^official-reread]: Official site, re-read 2026-11-30
 [^experience-guide]: Experience design field guide
+[^great-mother]: Great Mother Fest announcement

@@ -4,7 +4,7 @@ title: Open questions and leads
 description: Unresolved site, design, funding, organization, and program questions, plus named leads.
 status: draft
 tags: [ecodome, questions]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -73,6 +73,12 @@ sources:
   - id: ix-about
     resource: /sources/ix-art-park-about.md
     title: IX Art Park about page
+  - id: tomtom-reread
+    resource: /sources/tom-tom-partner-program-2026-12-07.md
+    title: Tom Tom partner program, re-read 2026-12-07
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # Site and structure
@@ -87,7 +93,7 @@ sources:
 
 # Organization
 
-- [Ecodome Cville, LLC](../organization/ecodome-cville-llc.md) is active in a third-party compilation of Virginia records, with an incorporate date of February 21, 2025. Ecodome Foundation appears there with an incorporate date of July 24, 2025 and status code PENDINACT. The foundation status line is truncated on that page. Neither record has been checked on the State Corporation Commission's own site, and neither is tied by a source to a contract, a bank account, or the pilot.[^llc-record][^foundation-record]
+- [Ecodome Cville, LLC](../organization/ecodome-cville-llc.md) is active in a third-party compilation of Virginia records, with an incorporate date of February 21, 2025. Ecodome Foundation appears there with an incorporate date of July 24, 2025 and status code PENDINACT. The foundation status line is truncated on that page. Neither record has been checked on the State Corporation Commission's own site, and neither is tied by a source to a contract, a bank account, or the pilot. A fundraiser page uses the name ECODOME Foundation for an April 2026 gathering and does not cite the compilation's entity number. See the [Cville Great Mother Fest](../community/great-mother-fest.md).[^llc-record][^foundation-record][^great-mother]
 
 # Funding
 
@@ -102,7 +108,7 @@ sources:
 - The November 2026 community notes name Claude and Muse simulator prototypes and do not record URLs. A later note records those URLs and a Grok Bot explore entry. See the [EARS build](../prototypes/ears-simulator.md).[^prototype-links][^community-context]
 - The [digital twin](../prototypes/ix-art-park-twin.md), the EARS simulator, and the deck's [image-to-experience](../prototypes/image-to-experience.md) work are not described as one pipeline.
 - Full citations for the [fulldome research slides](../evidence/why-a-dome.md) are not on the deck. The 781-undergraduate study has no author or result size printed.
-- The notes schedule a video jam on 2026-11-23. No later filed source reports whether it happened. See [community plans](../community/plans.md).[^community-context]
+- The notes schedule a video jam on 2026-11-23. As of 2026-12-07, no later filed source reports whether it happened. The community Discord was not readable for this pass. See [community plans](../community/plans.md).[^community-context]
 
 # Leads
 
@@ -120,7 +126,7 @@ sources:
 - Whether sponsors will cover the full pilot so admission can stay pay-what-you-can, and whether an aligned lead sponsor would name the dome for the event, is unanswered. BeCamp was named only as a possible conversation.[^discord-general]
 - No project tracking system was identified when Owen asked on November 24.
 - A renewable-powered LLM inference use of the dome was floated. The economics are unproven and need numbers. A calculator was shared; it is not a budget.[^discord-general]
-- A dome explorers cohort, stacked local meetup chapters, and a Reality Hack application were proposed. None is confirmed. EcoDome has not been recorded as a Tom Tom community partner. A letter of support from the Tom Tom Foundation has been received and is not filed here. That letter is not partner-program membership. A LinkedIn post's November 28 Round 2 close was not confirmed on the program page.[^discord-general][^coco-tracker]
+- A dome explorers cohort, stacked local meetup chapters, and a Reality Hack application were proposed. None is confirmed. EcoDome has not been recorded as a Tom Tom community partner. A letter of support from the Tom Tom Foundation has been received and is not filed here. That letter is not partner-program membership. A LinkedIn post's November 28 Round 2 close was not confirmed on the program page. That date has passed. A 2026-12-07 reading of the program page still does not mention the round, and it no longer shows the December 8 noon Eastern interest meeting that the November note recorded from the same URL. The meeting time had not arrived. Whether the call is still scheduled is open. The 2027 festival page retrieved the same day does not name EcoDome. See [Tom Tom 2027 community partners](../pilot/tom-tom-partner-program.md).[^discord-general][^coco-tracker][^tomtom-reread]
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
 - [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Her LinkedIn note the same day also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
@@ -130,6 +136,7 @@ sources:
 - The [experience field guide](../dome/experience-design.md), published after that decision, says the Charlottesville display architecture is not assumed finalized and lists projection or LED mapping as something to agree with the operator. The guide says it is not a verified commitment. Its phone-roadmap label "V1" means join-and-choose controls, a different sequence from the projector decision.[^experience-guide]
 - A search-index copy of the studio founding-members page offers a one-time $5,000 Founding Stone Circle lifetime membership. On 2026-11-30 the live URL redirected away from the project host, and the retrieved text stopped before any further contribution steps. Whether that offer is still open, and whether other amounts exist, is not confirmed. See [values](../community/values.md).[^founding-members]
 - On March 9, 2025 a free one-hour gathering at Three Notch'd at IX said attendees would hear where EcoDome will rise. The listing does not record what was announced. The about page places Three Notch'd in the Looking Glass building and still does not mention EcoDome. Later 2026 sources still say the pilot site is unconfirmed. See the [gathering page](../community/three-notchd-gathering.md).[^event-listing][^ix-about]
+- A press release dated April 9, 2026 announces a gathering on April 14, 2026, noon to 7 PM Eastern, hosted in collaboration with EcoDome at IX Art Park. A fundraiser page says ECODOME Foundation administers it. On 2026-12-07 that page still used the future tense and showed $765 toward a $2.2K goal. The registration URL named in the release no longer lists Charlottesville. April 14 has passed, and no post-event account is filed. This is not a booking of the April 2027 pilot. See the [Cville Great Mother Fest](../community/great-mother-fest.md).[^great-mother]
 
 # Resolved for version 1
 
@@ -157,3 +164,5 @@ sources:
 [^founding-members]: Founding Stone Circle page
 [^event-listing]: Three Notch'd gathering listing
 [^ix-about]: IX Art Park about page
+[^tomtom-reread]: Tom Tom partner program, re-read 2026-12-07
+[^great-mother]: Great Mother Fest announcement
