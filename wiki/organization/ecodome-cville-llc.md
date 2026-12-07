@@ -4,7 +4,7 @@ title: Ecodome Cville, LLC
 description: Virginia compilation entry for an active entity formed on February 21, 2025.
 status: draft
 tags: [ecodome, organization, virginia]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T16:45:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: llc-record
@@ -13,6 +13,9 @@ sources:
   - id: foundation-record
     resource: /sources/virginia-foundation-record.md
     title: Virginia record for Ecodome Foundation
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # What the compilation says
@@ -27,9 +30,12 @@ The LLC page also names Ecodome Foundation. That entity's [own compilation page]
 
 Nothing in these records says which entity would sign a site agreement, hold a permit, or receive sponsorship. The [public site](../sources/official-site.md) and the [April 2027 pilot](../pilot/april-2027.md) do not name either entity. How the company, the foundation, and the community funding preference fit together is unsettled on the [values page](../community/values.md).
 
+A fundraiser page dated March 2, 2026 says ECODOME Foundation administers support for the [Cville Great Mother Fest](../community/great-mother-fest.md) at IX Art Park. The page does not cite entity 11876430, and it does not say the compilation record and the fundraiser administrator are the same filing. On 2026-12-07 it showed $765 raised toward a $2.2K goal.[^great-mother]
+
 # Related
 
 The [project overview](../project.md) is the effort these names sit under. [Site options](../venue/site-options.md) is where place claims are compared. No source here records a street address for a venue.
 
 [^llc-record]: Virginia record for Ecodome Cville, LLC
 [^foundation-record]: Virginia record for Ecodome Foundation
+[^great-mother]: Great Mother Fest announcement

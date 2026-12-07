@@ -24,3 +24,5 @@
 * [Three Notch'd gathering listing](three-notchd-gathering.md) - Paraphrase of a completed free Eventbrite listing for a one-hour EcoDome gathering on March 9, 2025.
 * [IX Art Park about page](ix-art-park-about.md) - Paraphrase of the IX Art Park about page, accessed November 30, 2026.
 * [Experience design field guide](experience-design-guide.md) - Paraphrase of the November 2026 experience-design field guide published with the repository.
+* [Tom Tom partner program, re-read 2026-12-07](tom-tom-partner-program-2026-12-07.md) - Paraphrase of the Tom Tom community partner page, accessed December 7, 2026. The December 8 interest meeting is not on the page.
+* [Great Mother Fest announcement](great-mother-fest.md) - Paraphrase of an April 9, 2026 press release and a fundraiser page for an April 14, 2026 gathering named with EcoDome.

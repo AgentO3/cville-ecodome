@@ -1,11 +1,11 @@
 ---
 type: Plan
 title: Community plans
-description: Discussion cadence from the November 2026 notes, including the meetup where the deck was presented.
+description: November 2026 discussion cadence. The November 23 dates have passed with no outcome filed.
 status: draft
 tags: [ecodome, community]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-23T13:10:00Z" }
-stale_after: "2026-12-07T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
+stale_after: "2027-01-15T00:00:00Z"
 sources:
   - id: community-context
     resource: /sources/community-context.md
@@ -16,6 +16,12 @@ sources:
   - id: discord-general
     resource: /sources/discord-general-2026-11-23-24.md
     title: "Discord #general, November 23-24"
+  - id: tomtom-reread
+    resource: /sources/tom-tom-partner-program-2026-12-07.md
+    title: Tom Tom partner program, re-read 2026-12-07
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # Cadence in the notes
@@ -26,14 +32,22 @@ The same notes say Coco and Tina presented the dome at the Cville AI Explorers m
 
 # What is a later event
 
-The [April 2027 pilot](../pilot/april-2027.md) is a proposed public showcase, not one of these community meetings. The [values page](values.md) is where the funding preference from the same notes is kept. Items the notes leave open are on the [questions page](../questions/open-questions.md).
+The [April 2027 pilot](../pilot/april-2027.md) is a proposed public showcase, not one of these community meetings. [Hackadome](hackadome.md) is Coco's November 25 sketch of a pre-festival hackathon, and its dates are still open. The [values page](values.md) is where the funding preference from the same notes is kept. Items the notes leave open are on the [questions page](../questions/open-questions.md).
 
-The video jam's date is 2026-11-23. No source filed after the notes reports whether that jam happened. The [questions page](../questions/open-questions.md) records the gap.
+The video jam's date is 2026-11-23. As of 2026-12-07, no source filed after the notes reports whether that jam happened. The [questions page](../questions/open-questions.md) records the gap.
 
-An earlier public gathering, already completed, is the [Three Notch'd gathering](three-notchd-gathering.md) on March 9, 2025. It is not this cadence.
+An earlier public gathering, already completed, is the [Three Notch'd gathering](three-notchd-gathering.md) on March 9, 2025. It is not this cadence. An April 14, 2026 announcement is the [Cville Great Mother Fest](great-mother-fest.md). That date has passed, and it is a different gathering from this cadence.[^great-mother]
 
-A different gathering is in the Discord screenshots: a community meeting the evening of November 23 at 6:30 PM, which Cocolata8 asked to record. No recording is filed. The paraphrase, the cohort whiteboard, and the Reality Hack proposal are on the [November 23-24 Discord notes](discord-nov-23-24.md).[^discord-general]
+A different gathering is in the Discord screenshots: a community meeting the evening of November 23 at 6:30 PM, which Cocolata8 asked to record. That date has passed. No recording is filed. The paraphrase, the cohort whiteboard, and the Reality Hack proposal are on the [November 23-24 Discord notes](discord-nov-23-24.md).[^discord-general]
+
+# Reviewed on 2026-12-07
+
+This page's previous `stale_after` instant, 2026-12-07T00:00:00Z, has passed. The November notes still do not list the weekly topics or the jam's program. No December source in this bundle confirms that the weekly topics or the monthly voice chat continued. The community Discord was not readable for this pass.
+
+A separate meeting, still ahead of this update, is the virtual interest call on the [Tom Tom partner page](../pilot/tom-tom-partner-program.md): December 8 at noon Eastern. A December 7 reading of the program URL no longer shows that line. The clock time had not arrived. This page does not treat that call as one of the November gatherings.[^tomtom-reread]
 
 [^community-context]: Community context notes
 [^explorers-deck]: AI Explorers presentation
 [^discord-general]: Discord #general, November 23-24
+[^tomtom-reread]: Tom Tom partner program, re-read 2026-12-07
+[^great-mother]: Great Mother Fest announcement

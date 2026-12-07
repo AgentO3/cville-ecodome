@@ -4,7 +4,7 @@ title: Site options
 description: Candidate places named or implied in the sources, none of which confirms a site.
 status: draft
 tags: [ecodome, venue, site]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -43,6 +43,9 @@ sources:
   - id: ix-about
     resource: /sources/ix-art-park-about.md
     title: IX Art Park about page
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # No site is confirmed
@@ -58,6 +61,7 @@ None of the filed sources names a street address for EcoDome, a signed host, or 
 | Eventbrite listing for March 9, 2025 | A free one-hour gathering was moved to Three Notch'd at IX. The listing said attendees would hear where EcoDome will rise. | It does not record what site was announced. The title's "new location" is the gathering's location. See the [gathering page](../community/three-notchd-gathering.md).[^event-listing] |
 | IX Art Park's own site, read 2026-11-23, about page 2026-11-30 | The park is a real public place in central Charlottesville. Outdoor rentals use a concrete platform of about 150 by 100 feet. The about page says Three Notch'd shares the Looking Glass building. | The pages do not mention EcoDome.[^ix-website][^ix-about] |
 | Coco to Owen, 2026-11-25 | The team is meeting with IX about location, permitting, and use for all of April 2027. A Tom Tom letter of support has been received. | The meeting is not a booking. Permits and exact show dates are still open.[^coco-tracker] |
+| Press release, April 9, 2026 | An April 14, 2026 gathering is described as hosted in collaboration with EcoDome at IX Art Park. See the [Cville Great Mother Fest](../community/great-mother-fest.md). | The park's own pages do not mention it. The date has passed, and no post-event account is filed. It does not confirm the April 2027 pilot site.[^great-mother] |
 
 The interview is older than the deck. "Speaking with location partners" in April 2025 and "confirm site" in the later deck are the same kind of claim: the site was not finished then, and the later source still says it is not finished. City support remains the founder's description. The official site's "partner" sentence is about the city's character. Neither is a filed agreement.[^interview][^official-site][^community-context][^ix-website]
 
@@ -83,3 +87,4 @@ The [geometry page](../dome/geometry.md) is where the 50-foot proposals are comp
 [^official-reread]: Official site, re-read 2026-11-30
 [^event-listing]: Three Notch'd gathering listing
 [^ix-about]: IX Art Park about page
+[^great-mother]: Great Mother Fest announcement

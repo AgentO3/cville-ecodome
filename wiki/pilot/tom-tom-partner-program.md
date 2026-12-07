@@ -1,10 +1,10 @@
 ---
 type: Plan
 title: Tom Tom 2027 community partners
-description: Festival dates April 21-25, 2027, and the no-fee Community Partner Program basics.
+description: No-fee Community Partner Program for April 21-25, 2027. A December 7 reading no longer lists the December 8 interest call.
 status: draft
 tags: [ecodome, pilot, tomtom]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T22:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2026-12-09T00:00:00Z"
 resource: https://tomtomfoundation.org/partner-program
 sources:
@@ -17,6 +17,9 @@ sources:
   - id: holiday-message
     resource: /sources/coco-linkedin-holiday.md
     title: Holiday message, November 25
+  - id: tomtom-reread
+    resource: /sources/tom-tom-partner-program-2026-12-07.md
+    title: Tom Tom partner program, re-read 2026-12-07
 ---
 
 # Dates already in the wiki
@@ -27,6 +30,8 @@ The [April 2027 pilot](april-2027.md) already proposes a showcase with Tom Tom o
 
 The [program page](https://tomtomfoundation.org/partner-program), as recorded with the Discord note, says there is no fee. Partners bring materials or a venue. Sponsors of $2,500 or more are to be reported by March 1. A LinkedIn post said Round 2 closes November 28. That deadline was not confirmed on the program page when the note was written. A virtual interest meeting is December 8 at noon Eastern Time.
 
+On 2026-12-07 the same program URL still says there is no application or participation fee, that partners supply their own materials and usually their own venue, and that sponsors over $2,500 are reported by March 1. It still prints April 21-25, 2027. It does not name EcoDome, a November 28 round, or a December 8 meeting. The November note's December 8 line is absent from this reading. The reading does not say the call was cancelled. At the time of the reading, noon Eastern on December 8 had not arrived. The festival page retrieved the same day does not contain the word EcoDome. The paraphrase is the [December 7 re-read](../sources/tom-tom-partner-program-2026-12-07.md). This page's `stale_after` instant, 2026-12-09, has not passed. Whether the call is still scheduled is on [open questions](../questions/open-questions.md).[^tomtom-reread]
+
 This page does not say EcoDome has joined the program. The [Discord notes](../community/discord-nov-23-24.md) are the channel discussion that pointed at these pages.
 
 On November 25, Coco said the Tom Tom Foundation has sent a letter of support, and that tracker items which had been marked not started now have conversations underway. The letter is the one item she described as received. It is not membership in this partner program, and it is not a booking of the April 21-25 window. She is budgeting four days of public programming inside that window. The [April 2027 pilot](april-2027.md) still carries the deck's five-day proposal beside that. The paraphrase is the [tracker update](../sources/coco-tracker-update.md).[^coco-tracker]
@@ -36,3 +41,4 @@ Coco's November 25 [LinkedIn note](../sources/coco-linkedin-holiday.md) restates
 [^discord-general]: Discord #general, November 23-24
 [^coco-tracker]: Coco tracker update, November 25
 [^holiday-message]: Holiday message, November 25
+[^tomtom-reread]: Tom Tom partner program, re-read 2026-12-07

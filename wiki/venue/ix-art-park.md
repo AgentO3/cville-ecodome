@@ -4,7 +4,7 @@ title: IX Art Park
 description: Charlottesville art park named in the notes; its own site does not mention EcoDome, and the pilot site is unconfirmed.
 status: draft
 tags: [ecodome, venue, charlottesville]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
 stale_after: "2027-03-01T00:00:00Z"
 sources:
   - id: community-context
@@ -28,6 +28,9 @@ sources:
   - id: event-listing
     resource: /sources/three-notchd-gathering.md
     title: Three Notch'd gathering listing
+  - id: great-mother
+    resource: /sources/great-mother-fest.md
+    title: Great Mother Fest announcement
 ---
 
 # What the project sources say
@@ -50,6 +53,8 @@ The [about page](../sources/ix-art-park-about.md), read on 2026-11-30, still doe
 
 A completed gathering on March 9, 2025 was listed at Three Notch'd at IX. That places the gathering in this complex. It is not a booking of the park for the dome. The listing is the [Three Notch'd gathering](../community/three-notchd-gathering.md).[^event-listing]
 
+A press release dated April 9, 2026 says an April 14, 2026 gathering was hosted in collaboration with EcoDome at this park. The park pages above do not mention that fest. The announcement is the [Cville Great Mother Fest](../community/great-mother-fest.md). It does not book the park for April 2027.[^great-mother]
+
 # A geodesic dome that is not EcoDome
 
 A [C-VILLE Weekly article](../sources/ix-nest-2016.md) dated August 24, 2016 describes an IX exhibit called Nest, built over a geodesic dome that had been at Burning Man. The article does not mention EcoDome, does not call the dome vegetative, and does not give a diameter. The 2026 park pages above do not mention Nest. Whether that structure is still in the courtyard is an [open question](../questions/open-questions.md). It is not the proposed 50-foot venue.[^nest-2016]
@@ -65,3 +70,4 @@ A [C-VILLE Weekly article](../sources/ix-nest-2016.md) dated August 24, 2016 des
 [^coco-tracker]: Coco tracker update, November 25
 [^ix-about]: IX Art Park about page
 [^event-listing]: Three Notch'd gathering listing
+[^great-mother]: Great Mother Fest announcement
