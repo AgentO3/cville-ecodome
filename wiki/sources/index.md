@@ -26,3 +26,7 @@
 * [Experience design field guide](experience-design-guide.md) - Paraphrase of the November 2026 experience-design field guide published with the repository.
 * [Tom Tom partner program, re-read 2026-12-07](tom-tom-partner-program-2026-12-07.md) - Paraphrase of the Tom Tom community partner page, accessed December 7, 2026. The December 8 interest meeting is not on the page.
 * [Great Mother Fest announcement](great-mother-fest.md) - Paraphrase of an April 9, 2026 press release and a fundraiser page for an April 14, 2026 gathering named with EcoDome.
+* [Owen grant-options scan, December 9](owen-grant-scan-2026-12-09.md) - Paraphrase of Owen's December 9, 2026 scan of grant windows for EcoDome. These are options, not applications.
+* [Grant funder pages, read 2026-12-14](grant-funder-pages-2026-12-14.md) - Paraphrase of public funder pages read on December 14, 2026 to check Owen's grant-options scan.
+* [Tom Tom partner program, re-read 2026-12-14](tom-tom-partner-program-2026-12-14.md) - Paraphrase of Tom Tom's partner, festival, and calendar pages on December 14, 2026. The December 8 call's outcome is not stated.
+* [Studio site redirect, 2026-12-14](cocolata-studio-redirect-2026-12-14.md) - The studio host, including the founding-members path, redirected away from the project on December 14, 2026. The destination was not copied.

@@ -3,6 +3,7 @@
 # Posture
 
 * [Community values and funding](values.md) - Independence preference, set beside sponsorship, donations, a membership campaign, and a $5,000 founding-circle offer.
+* [Grant options scan](grant-options.md) - Public grant windows checked on December 14, 2026 against Owen's December 9 scan. These are options, not applications.
 
 # Cadence
 

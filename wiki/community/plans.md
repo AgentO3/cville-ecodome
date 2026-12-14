@@ -4,7 +4,7 @@ title: Community plans
 description: November 2026 discussion cadence. The November 23 dates have passed with no outcome filed.
 status: draft
 tags: [ecodome, community]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
 stale_after: "2027-01-15T00:00:00Z"
 sources:
   - id: community-context
@@ -19,6 +19,9 @@ sources:
   - id: tomtom-reread
     resource: /sources/tom-tom-partner-program-2026-12-07.md
     title: Tom Tom partner program, re-read 2026-12-07
+  - id: tomtom-1214
+    resource: /sources/tom-tom-partner-program-2026-12-14.md
+    title: Tom Tom partner program, re-read 2026-12-14
   - id: great-mother
     resource: /sources/great-mother-fest.md
     title: Great Mother Fest announcement
@@ -44,10 +47,13 @@ A different gathering is in the Discord screenshots: a community meeting the eve
 
 This page's previous `stale_after` instant, 2026-12-07T00:00:00Z, has passed. The November notes still do not list the weekly topics or the jam's program. No December source in this bundle confirms that the weekly topics or the monthly voice chat continued. The community Discord was not readable for this pass.
 
-A separate meeting, still ahead of this update, is the virtual interest call on the [Tom Tom partner page](../pilot/tom-tom-partner-program.md): December 8 at noon Eastern. A December 7 reading of the program URL no longer shows that line. The clock time had not arrived. This page does not treat that call as one of the November gatherings.[^tomtom-reread]
+A separate meeting is the virtual interest call on the [Tom Tom partner page](../pilot/tom-tom-partner-program.md): December 8 at noon Eastern. A December 7 reading of the program URL no longer showed that line. At that reading the clock time had not arrived. This page does not treat that call as one of the November gatherings.[^tomtom-reread]
+
+On 2026-12-14 that noon Eastern time had passed. The foundation calendar still listed the meeting and did not say whether it happened. The outcome is unknown.[^tomtom-1214] The community Discord was not readable for this pass either. The bot login failed with the message "Used disallowed intents." The November 23 video jam and the November 23 evening meeting still have no filed outcome.
 
 [^community-context]: Community context notes
 [^explorers-deck]: AI Explorers presentation
 [^discord-general]: Discord #general, November 23-24
 [^tomtom-reread]: Tom Tom partner program, re-read 2026-12-07
+[^tomtom-1214]: Tom Tom partner program, re-read 2026-12-14
 [^great-mother]: Great Mother Fest announcement

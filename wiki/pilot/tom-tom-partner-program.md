@@ -1,11 +1,11 @@
 ---
 type: Plan
 title: Tom Tom 2027 community partners
-description: No-fee Community Partner Program for April 21-25, 2027. A December 7 reading no longer lists the December 8 interest call.
+description: No-fee Community Partner Program for April 21-25, 2027. The December 8 interest call has passed, and no public page reports its outcome.
 status: draft
 tags: [ecodome, pilot, tomtom]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
-stale_after: "2026-12-09T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
+stale_after: "2026-12-21T00:00:00Z"
 resource: https://tomtomfoundation.org/partner-program
 sources:
   - id: discord-general
@@ -20,6 +20,9 @@ sources:
   - id: tomtom-reread
     resource: /sources/tom-tom-partner-program-2026-12-07.md
     title: Tom Tom partner program, re-read 2026-12-07
+  - id: tomtom-1214
+    resource: /sources/tom-tom-partner-program-2026-12-14.md
+    title: Tom Tom partner program, re-read 2026-12-14
 ---
 
 # Dates already in the wiki
@@ -30,7 +33,9 @@ The [April 2027 pilot](april-2027.md) already proposes a showcase with Tom Tom o
 
 The [program page](https://tomtomfoundation.org/partner-program), as recorded with the Discord note, says there is no fee. Partners bring materials or a venue. Sponsors of $2,500 or more are to be reported by March 1. A LinkedIn post said Round 2 closes November 28. That deadline was not confirmed on the program page when the note was written. A virtual interest meeting is December 8 at noon Eastern Time.
 
-On 2026-12-07 the same program URL still says there is no application or participation fee, that partners supply their own materials and usually their own venue, and that sponsors over $2,500 are reported by March 1. It still prints April 21-25, 2027. It does not name EcoDome, a November 28 round, or a December 8 meeting. The November note's December 8 line is absent from this reading. The reading does not say the call was cancelled. At the time of the reading, noon Eastern on December 8 had not arrived. The festival page retrieved the same day does not contain the word EcoDome. The paraphrase is the [December 7 re-read](../sources/tom-tom-partner-program-2026-12-07.md). This page's `stale_after` instant, 2026-12-09, has not passed. Whether the call is still scheduled is on [open questions](../questions/open-questions.md).[^tomtom-reread]
+On 2026-12-07 the same program URL still says there is no application or participation fee, that partners supply their own materials and usually their own venue, and that sponsors over $2,500 are reported by March 1. It still prints April 21-25, 2027. It does not name EcoDome, a November 28 round, or a December 8 meeting. The November note's December 8 line is absent from this reading. The reading does not say the call was cancelled. At the time of that reading, noon Eastern on December 8 had not arrived. The festival page retrieved that day does not contain the word EcoDome. The paraphrase is the [December 7 re-read](../sources/tom-tom-partner-program-2026-12-07.md).[^tomtom-reread]
+
+On 2026-12-14 the partner page still says the same things about the fee, the partners' own materials and venue, the March 1 sponsor report, and April 21-25, 2027. It still does not name EcoDome or a December 8 meeting. The festival page still does not contain EcoDome or Hackadome. The foundation calendar, read after that noon Eastern time, still lists a community interest meeting on Tuesday, December 8 at 12 pm, virtual. It does not say the meeting was held or cancelled. A search the same day found other public listings for the meeting, and none of them stated an outcome. The outcome is unknown. A post dated December 4 says Innovation Showcase applications are open with a deadline of February 1, 2027. That post does not name EcoDome or Hackadome, and it is not an application by this project. The December 7 pass did not read the post. The paraphrase is the [December 14 re-read](../sources/tom-tom-partner-program-2026-12-14.md).[^tomtom-1214]
 
 This page does not say EcoDome has joined the program. The [Discord notes](../community/discord-nov-23-24.md) are the channel discussion that pointed at these pages.
 
@@ -42,3 +47,4 @@ Coco's November 25 [LinkedIn note](../sources/coco-linkedin-holiday.md) restates
 [^coco-tracker]: Coco tracker update, November 25
 [^holiday-message]: Holiday message, November 25
 [^tomtom-reread]: Tom Tom partner program, re-read 2026-12-07
+[^tomtom-1214]: Tom Tom partner program, re-read 2026-12-14

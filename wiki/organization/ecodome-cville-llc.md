@@ -4,7 +4,7 @@ title: Ecodome Cville, LLC
 description: Virginia compilation entry for an active entity formed on February 21, 2025.
 status: draft
 tags: [ecodome, organization, virginia]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: llc-record
@@ -16,6 +16,9 @@ sources:
   - id: great-mother
     resource: /sources/great-mother-fest.md
     title: Great Mother Fest announcement
+  - id: funder-pages
+    resource: /sources/grant-funder-pages-2026-12-14.md
+    title: Grant funder pages, read 2026-12-14
 ---
 
 # What the compilation says
@@ -32,6 +35,8 @@ Nothing in these records says which entity would sign a site agreement, hold a p
 
 A fundraiser page dated March 2, 2026 says ECODOME Foundation administers support for the [Cville Great Mother Fest](../community/great-mother-fest.md) at IX Art Park. The page does not cite entity 11876430, and it does not say the compilation record and the fundraiser administrator are the same filing. On 2026-12-07 it showed $765 raised toward a $2.2K goal.[^great-mother]
 
+A December 14 reading of public grant pages is the [grant options](../community/grant-options.md) page. Several of those programs expect a 501(c)(3), and some accept a fiscal sponsor. This compilation's PENDINACT line has still not been checked on the Commission's own site, so this page does not treat the foundation as eligible for any of them. No application is filed.[^funder-pages][^foundation-record]
+
 # Related
 
 The [project overview](../project.md) is the effort these names sit under. [Site options](../venue/site-options.md) is where place claims are compared. No source here records a street address for a venue.
@@ -39,3 +44,4 @@ The [project overview](../project.md) is the effort these names sit under. [Site
 [^llc-record]: Virginia record for Ecodome Cville, LLC
 [^foundation-record]: Virginia record for Ecodome Foundation
 [^great-mother]: Great Mother Fest announcement
+[^funder-pages]: Grant funder pages, read 2026-12-14
