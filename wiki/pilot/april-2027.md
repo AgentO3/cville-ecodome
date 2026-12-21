@@ -67,7 +67,7 @@ On November 25, Coco's [LinkedIn note](../sources/coco-linkedin-holiday.md) says
 
 # Money and reporting
 
-The fundraising goal, the approximate allocation, pay-what-you-can admission, and the proposed sponsor terms are on the [budget page](budget-and-sponsorship.md). Coco is named on the deck as founder and as the person to start a sponsor conversation with. This page does not repeat a surname.
+The fundraising goal, the approximate allocation, pay-what-you-can admission, and the proposed sponsor terms are on the [budget page](budget-and-sponsorship.md). The public partner program for those festival dates is on [Tom Tom 2027 community partners](tom-tom-partner-program.md). Coco is named on the deck as founder and as the person to start a sponsor conversation with. This page does not repeat a surname.
 
 Proposed reporting, still to be agreed, would cover programs and sessions delivered, session visits and supported places, optional feedback, and whether agreed sponsor benefits were delivered. The deck promises a short post-pilot summary, aggregate results only, unique-visitor counts only when they can be counted reliably, and no audience target or research outcome.
 
