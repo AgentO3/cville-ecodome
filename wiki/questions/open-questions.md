@@ -4,7 +4,7 @@ title: Open questions and leads
 description: Unresolved site, design, funding, organization, and program questions, plus named leads.
 status: draft
 tags: [ecodome, questions]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -91,6 +91,9 @@ sources:
   - id: studio-redirect
     resource: /sources/cocolata-studio-redirect-2026-12-14.md
     title: Studio site redirect, 2026-12-14
+  - id: tomtom-1221
+    resource: /sources/tom-tom-partner-program-2026-12-21.md
+    title: Tom Tom partner program, re-read 2026-12-21
 ---
 
 # Site and structure
@@ -112,16 +115,16 @@ sources:
 - The notes prefer independence from frontier AI labs and corporate funders, and they call the funding model open. The deck proposes a $175,000 sponsorship pilot. The official site asks for founding members and donations. The interview describes a membership campaign. The Alignable listing adds founding-circle and corporate-sponsorship labels. How those fit together is not stated. See [values](../community/values.md).[^community-context][^official-site][^interview][^alignable]
 - Sponsor benefits, admission, and the budget lines are explicitly proposed and under review. See the [budget page](../pilot/budget-and-sponsorship.md).
 - What "backed by the City of Charlottesville" refers to, in the April 2025 interview, is not documented in any later source.[^interview]
-- Owen's December 9 scan lists public grant windows. A December 14 reading of the funders' pages is the [grant options](../community/grant-options.md) page. No application is filed. The foundation's tax-exempt status is still the compilation's PENDINACT line, unchecked on the Commission's site, so eligibility for the 501(c)(3) programs is unverified. Owen's note that STEM Action Grants might fit Hackadome is unverified against the funder's rules. The city's arts window was still open on December 14 and closes December 31, 2026. The NEA February cycle's earliest start on the funder's page is January 1, 2028.[^owen-scan][^funder-pages][^foundation-record]
+- Owen's December 9 scan lists public grant windows. A December 14 reading of the funders' pages is the [grant options](../community/grant-options.md) page. No application is filed. The foundation's tax-exempt status is still the compilation's PENDINACT line, unchecked on the Commission's site, so eligibility for the 501(c)(3) programs is unverified. Owen's note that STEM Action Grants might fit Hackadome is unverified against the funder's rules. The city's arts window was still open on December 14 and closes December 31, 2026. As of December 21 that close is ten days away, and the funder pages were not re-read. Virginia Humanities Opportunity Grants open January 1, 2027. The Charlottesville Area Community Foundation page prints a round from January 4 to February 15 without a year. The NEA February cycle's earliest start on the funder's page is January 1, 2028.[^owen-scan][^funder-pages][^foundation-record]
 
 # Programs and tools
 
-- The deck says five programming concepts were submitted and does not name them. NEXTGEN, the elements experience, and the pre-festival hackathon are the programs it does describe. The official site's six program areas and the Alignable catalog are not mapped onto those names. See [immersive content](../dome/immersive-content.md).[^official-site][^alignable]
+- The deck says five programming concepts were submitted and does not name them. NEXTGEN, the elements experience, and the pre-festival hackathon are the programs it does describe. The official site's six program areas and the Alignable catalog are not mapped onto those names. A December 21 reading of the Tom Tom partner page names NEXTGEN as the 2027 festival theme. No source says that theme is the deck's youth program. See [immersive content](../dome/immersive-content.md).[^official-site][^alignable][^tomtom-1221]
 - The notes float a WebXR toolkit around [Dome Tools](../tools/dome-tools.md) and virtual multiplayer watch parties. The specification's first simulator release excludes multiplayer synchronization and live audience tracking. The sources do not reconcile these.
 - The November 2026 community notes name Claude and Muse simulator prototypes and do not record URLs. A later note records those URLs and a Grok Bot explore entry. See the [EARS build](../prototypes/ears-simulator.md).[^prototype-links][^community-context]
 - The [digital twin](../prototypes/ix-art-park-twin.md), the EARS simulator, and the deck's [image-to-experience](../prototypes/image-to-experience.md) work are not described as one pipeline.
 - Full citations for the [fulldome research slides](../evidence/why-a-dome.md) are not on the deck. The 781-undergraduate study has no author or result size printed.
-- The notes schedule a video jam on 2026-11-23. As of 2026-12-07, no later filed source reports whether it happened. The community Discord was not readable for this pass. See [community plans](../community/plans.md).[^community-context]
+- The notes schedule a video jam on 2026-11-23. As of 2026-12-21, no later filed source reports whether it happened. The community Discord was not readable: the bot login failed with "Used disallowed intents." The November 23 evening meeting still has no filed recording. See [community plans](../community/plans.md).[^community-context]
 
 # Leads
 
@@ -139,7 +142,7 @@ sources:
 - Whether sponsors will cover the full pilot so admission can stay pay-what-you-can, and whether an aligned lead sponsor would name the dome for the event, is unanswered. BeCamp was named only as a possible conversation.[^discord-general]
 - No project tracking system was identified when Owen asked on November 24.
 - A renewable-powered LLM inference use of the dome was floated. The economics are unproven and need numbers. A calculator was shared; it is not a budget.[^discord-general]
-- A dome explorers cohort, stacked local meetup chapters, and a Reality Hack application were proposed. None is confirmed. EcoDome has not been recorded as a Tom Tom community partner. A letter of support from the Tom Tom Foundation has been received and is not filed here. That letter is not partner-program membership. A LinkedIn post's November 28 Round 2 close was not confirmed on the program page. That date has passed. A 2026-12-07 reading of the program page still does not mention the round, and it no longer shows the December 8 noon Eastern interest meeting that the November note recorded from the same URL. The meeting time had not arrived then. On 2026-12-14 that time had passed. The foundation calendar still listed the meeting and did not say whether it happened. The outcome is unknown. The festival page still does not name EcoDome. A December 4 post opens Innovation Showcase applications through February 1, 2027 and does not name EcoDome. No application to that showcase is filed. See [Tom Tom 2027 community partners](../pilot/tom-tom-partner-program.md).[^discord-general][^coco-tracker][^tomtom-reread][^tomtom-1214]
+- A dome explorers cohort, stacked local meetup chapters, and a Reality Hack application were proposed. None is confirmed. EcoDome has not been recorded as a Tom Tom community partner. A letter of support from the Tom Tom Foundation has been received and is not filed here. That letter is not partner-program membership. A LinkedIn post's November 28 Round 2 close was not confirmed on the program page. That date has passed. A 2026-12-07 reading of the program page still does not mention the round, and it no longer shows the December 8 noon Eastern interest meeting that the November note recorded from the same URL. The meeting time had not arrived then. On 2026-12-14 that time had passed. The foundation calendar still listed the meeting and did not say whether it happened. The outcome is unknown. The festival page still does not name EcoDome. A December 4 post opens Innovation Showcase applications through February 1, 2027 and does not name EcoDome. No application to that showcase is filed. On 2026-12-21 the partner page still does not name EcoDome. The calendar was not re-read that day. See [Tom Tom 2027 community partners](../pilot/tom-tom-partner-program.md).[^discord-general][^coco-tracker][^tomtom-reread][^tomtom-1214][^tomtom-1221]
 - The deck proposes a five-day showcase. Coco's November 25 update budgets four days of public programming inside April 21-25, 2027. Exact show dates are still open.[^coco-tracker]
 - [Hackadome](../community/hackadome.md) dates are not set. A first 90-minute tech session has happened, and Cville AI Explorers are brainstorming. Conversations with people from MIT Reality Hack and UVA are underway and name no one. Whether Hackadome is the deck's one-day media lab is not said. Coco asked for tech-sponsor ideas for the hackathon. None are named. Her LinkedIn note the same day also names Hackadome as leading into Tom Tom 2027 and does not say it is the deck's hackathon, the Reality Hack mark, or the Dome Tools idea. See [holiday outreach](../community/holiday-outreach.md).[^coco-tracker][^holiday-message]
 - Coco asked for a "Help build Hackadome" link near the top of the tracker. No URL was provided.[^coco-tracker]
@@ -183,3 +186,4 @@ sources:
 [^owen-scan]: Owen grant-options scan, December 9
 [^funder-pages]: Grant funder pages, read 2026-12-14
 [^studio-redirect]: Studio site redirect, 2026-12-14
+[^tomtom-1221]: Tom Tom partner program, re-read 2026-12-21

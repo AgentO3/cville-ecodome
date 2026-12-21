@@ -4,8 +4,8 @@ title: Grant options scan
 description: Public grant windows checked on December 14, 2026 against Owen's December 9 scan. These are options, not applications.
 status: draft
 tags: [ecodome, funding, grants]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
-stale_after: "2027-01-06T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
+stale_after: "2026-12-28T00:00:00Z"
 sources:
   - id: owen-scan
     resource: /sources/owen-grant-scan-2026-12-09.md
@@ -26,13 +26,13 @@ The [organization page](../organization/ecodome-cville-llc.md) still rests on a 
 
 # City arts pool
 
-The City of Charlottesville grants table lists a Vibrant Community Fund arts program with $250,000 available, an application period of November 18, 2026 through December 31, 2026, and funding availability on July 1, 2027. A city news item dated November 20, 2026 says eligible applicants are 501(c)(3) nonprofits and that the portal closes at 11:59 PM on December 31, 2026. The $250,000 figure is the amount the city intends to award across the program. It is not an amount offered to EcoDome. On December 14 the window was still open. July 1, 2027 is after the [April 21-25, 2027 pilot](../pilot/april-2027.md) dates. The pages do not name EcoDome.[^funder-pages]
+The City of Charlottesville grants table lists a Vibrant Community Fund arts program with $250,000 available, an application period of November 18, 2026 through December 31, 2026, and funding availability on July 1, 2027. A city news item dated November 20, 2026 says eligible applicants are 501(c)(3) nonprofits and that the portal closes at 11:59 PM on December 31, 2026. The $250,000 figure is the amount the city intends to award across the program. It is not an amount offered to EcoDome. On December 14 the window was still open. This December 21 pass did not re-read the city pages. As of December 21, that close is ten days away. July 1, 2027 is after the [April 21-25, 2027 pilot](../pilot/april-2027.md) dates. The pages do not name EcoDome.[^funder-pages]
 
 Owen's scan matches those dates, the program total, the July 1 availability, and the 501(c)(3) limit.[^owen-scan]
 
 # Virginia Humanities
 
-Community Action Grants award up to $1,500. Applications are rolling, and the event must take place no sooner than three months after submission. Opportunity Grants award up to $5,000. The page opens the next cycle on January 1, 2027 at 9:00 AM, closes it on January 31, 2027 at 11:59 PM, and sets a decision date of March 22, 2027. Both programs point at a FAQ that includes 501(c)(3) nonprofits among eligible applicants and says the funder supports projects that interpret the arts, not projects that primarily produce art. The FAQ's fiscal-sponsor sentence is limited to groups that are not recognized Tribal Nations. This page does not read that sentence as a general path for EcoDome. Neither program page names EcoDome. A humanities fit for this project is unverified.[^funder-pages]
+Community Action Grants award up to $1,500. Applications are rolling, and the event must take place no sooner than three months after submission. Opportunity Grants award up to $5,000. The page opens the next cycle on January 1, 2027 at 9:00 AM, closes it on January 31, 2027 at 11:59 PM, and sets a decision date of March 22, 2027. As of December 21, that opening is eleven days away. Both programs point at a FAQ that includes 501(c)(3) nonprofits among eligible applicants and says the funder supports projects that interpret the arts, not projects that primarily produce art. The FAQ's fiscal-sponsor sentence is limited to groups that are not recognized Tribal Nations. This page does not read that sentence as a general path for EcoDome. Neither program page names EcoDome. A humanities fit for this project is unverified.[^funder-pages]
 
 # National Endowment for the Arts
 
@@ -52,11 +52,11 @@ On December 14, Epic MegaGrants showed no open submission window. Its listed Cyc
 
 Virginia Commission for the Arts Community Impact Grants say a group without tax-exempt status may apply through a Virginia fiscal agent who signs and is legally responsible for the grant. The page's deadline is April 1, 2026, for activity from July 1, 2026 through June 15, 2027. That deadline has passed. This reading did not find a later date on the page. Printed awards are generally $1,000 to $5,000, with a 1:1 cash match.[^funder-pages]
 
-The Charlottesville Area Community Foundation says it accepts grant applications from fiscally sponsored projects and does not itself provide fiscal sponsorship. Its Bama Works Fund includes the arts and humanities among its interests, allows a fiscal sponsor, and lists awards up to $10,000. The page prints a round from January 4 to February 15 without a year on those dates, and a second round whose decision line prints December 2026. This pass did not survey other community foundations. Owen's scan said the commission and some community-foundation funds accept fiscally sponsored applicants. The two pages above support that statement for these programs. They do not name a sponsor for EcoDome.[^owen-scan][^funder-pages]
+The Charlottesville Area Community Foundation says it accepts grant applications from fiscally sponsored projects and does not itself provide fiscal sponsorship. Its Bama Works Fund includes the arts and humanities among its interests, allows a fiscal sponsor, and lists awards up to $10,000. The page prints a round from January 4 to February 15 without a year on those dates, and a second round whose decision line prints December 2026. As of December 21, January 4 is fourteen days away if that undated round is the next one. This pass did not re-read the foundation pages and did not survey other community foundations. Owen's scan said the commission and some community-foundation funds accept fiscally sponsored applicants. The two pages above support that statement for these programs. They do not name a sponsor for EcoDome.[^owen-scan][^funder-pages]
 
 # Still open
 
-No filed source says EcoDome has applied to any of these programs. The [values page](values.md) keeps the separate preference about who funds the project. Unverified eligibility and the unknown December 8 Tom Tom outcome are on [open questions](../questions/open-questions.md).
+No filed source says EcoDome has applied to any of these programs. The [values page](values.md) keeps the separate preference about who funds the project. Unverified eligibility and the unknown December 8 Tom Tom outcome are on [open questions](../questions/open-questions.md). This page's `stale_after` is now 2026-12-28 so the next weekly pass can re-read the city window before the December 31 close.
 
 [^owen-scan]: Owen grant-options scan, December 9
 [^funder-pages]: Grant funder pages, read 2026-12-14

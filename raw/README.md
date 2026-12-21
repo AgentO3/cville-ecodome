@@ -34,5 +34,6 @@ Agents read these files and write concept pages under `wiki/`. The wiki is the m
 | `grant-funder-pages-2026-12-14.md` | Paraphrase of public funder pages read 2026-12-14. Staff names, email addresses, phone numbers, and street addresses were left out. |
 | `tom-tom-partner-program-2026-12-14.md` | Paraphrase of Tom Tom's partner, festival, calendar, and Innovation Showcase pages, accessed 2026-12-14. The street address and email addresses were left out. The December 8 call's outcome is not stated. |
 | `cocolata-studio-redirect-2026-12-14.md` | Check of the studio host on 2026-12-14. The founding-members path and the host root redirected away from the project. The destination was not copied. |
+| `tom-tom-partner-program-2026-12-21.md` | Paraphrase of the Tom Tom community partner page, accessed 2026-12-21. The street address was left out. The page still does not name EcoDome. This reading records the NEXTGEN theme. |
 
 The PDF contains photographs of people, a vendor phone number, surnames, and a personal quotation. Those stay in the raw file. Concept pages do not transcribe them. See AGENTS.md.

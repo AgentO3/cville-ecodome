@@ -4,8 +4,8 @@ title: "Discord notes, November 23-24"
 description: "Paraphrased #general discussion of display, permits, sponsors, a cohort, and a meeting on November 23."
 status: draft
 tags: [ecodome, community, discord]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-25T13:15:00Z" }
-stale_after: "2026-12-15T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
+stale_after: "2026-12-28T00:00:00Z"
 sources:
   - id: discord-general
     resource: /sources/discord-general-2026-11-23-24.md
@@ -28,6 +28,8 @@ Owen also said that if the projection dome is portable, wedding and corporate re
 # Meeting, cohort, and Reality Hack
 
 A community meeting was held the evening of November 23 at 6:30 PM. Cocolata8 asked that it be recorded. No recording is filed. This is not the same item as the video jam named in the November community notes. [Community plans](plans.md) still does not say whether that jam happened.
+
+This page's previous `stale_after` instant, 2026-12-15T00:00:00Z, has passed. On 2026-12-21 the community Discord still could not be read. The bot login failed with "Used disallowed intents." The November 23 evening meeting still has no filed recording or outcome. The November 23 video jam still has no filed outcome.
 
 ndk shared a tldraw board, [dome notes](https://www.tldraw.com/f/af0MtxiVuns0X8vm9Dw-G?d=v-902.-873.4492.3392.page). Stickies described a dome explorers cohort to help local people learn to produce and exhibit dome media, and stacking Charlottesville meetup chapters so they can pool resources. Named examples were XR Guild, Immersive Story Club, and AI Tinkerers. Those chapters are not confirmed as partners.
 

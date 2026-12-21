@@ -4,8 +4,8 @@ title: Owen grant-options scan, December 9
 description: Paraphrase of Owen's December 9, 2026 scan of grant windows for EcoDome. These are options, not applications.
 status: draft
 tags: [ecodome, source, funding, grants]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
-stale_after: "2027-01-06T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
+stale_after: "2026-12-28T00:00:00Z"
 sources:
   - id: owen-file
     resource: ../../raw/owen-grant-scan-2026-12-09.md

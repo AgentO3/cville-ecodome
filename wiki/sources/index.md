@@ -30,3 +30,4 @@
 * [Grant funder pages, read 2026-12-14](grant-funder-pages-2026-12-14.md) - Paraphrase of public funder pages read on December 14, 2026 to check Owen's grant-options scan.
 * [Tom Tom partner program, re-read 2026-12-14](tom-tom-partner-program-2026-12-14.md) - Paraphrase of Tom Tom's partner, festival, and calendar pages on December 14, 2026. The December 8 call's outcome is not stated.
 * [Studio site redirect, 2026-12-14](cocolata-studio-redirect-2026-12-14.md) - The studio host, including the founding-members path, redirected away from the project on December 14, 2026. The destination was not copied.
+* [Tom Tom partner program, re-read 2026-12-21](tom-tom-partner-program-2026-12-21.md) - Paraphrase of the Tom Tom community partner page on December 21, 2026. The page still does not name EcoDome.

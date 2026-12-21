@@ -6,7 +6,7 @@ status: draft
 tags: [ecodome, source, pilot, tomtom]
 resource: https://tomtomfoundation.org/partner-program
 generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-07T16:00:00Z" }
-stale_after: "2026-12-16T00:00:00Z"
+stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: partner-file
     resource: ../../raw/tom-tom-partner-program-2026-12-07.md

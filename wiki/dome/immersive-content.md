@@ -4,7 +4,7 @@ title: Immersive content
 description: Simulator environments, the pilot deck's experiences, the public-site pillars, and the proposed field-guide formats.
 status: draft
 tags: [ecodome, dome, content]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
 stale_after: "2027-03-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -34,6 +34,9 @@ sources:
   - id: experience-guide
     resource: /sources/experience-design-guide.md
     title: Experience design field guide
+  - id: tomtom-1221
+    resource: /sources/tom-tom-partner-program-2026-12-21.md
+    title: Tom Tom partner program, re-read 2026-12-21
 ---
 
 # Pilot experiences
@@ -52,7 +55,7 @@ The April 2025 interview describes the interior as immersive media, concerts, st
 
 The [Alignable listing](../sources/alignable-listing.md) is a catalog, not a calendar. Its about text names virtual reality expeditions, cosmic disco dances, and mindfulness meditation soundbaths. The 23 labels include 360 film screenings, concerts, venue rentals, interactive art, workshops, XR/AR/VR training, youth programs, and corporate sessions. The page truncates several blurbs and gives no prices.[^alignable]
 
-NEXTGEN on the deck and "education and youth programming" on the site are related phrases from different sources. Neither source says they are the same program. The [questions page](../questions/open-questions.md) keeps that open.
+NEXTGEN on the deck and "education and youth programming" on the site are related phrases from different sources. Neither source says they are the same program. A December 21 reading of the Tom Tom partner page names NEXTGEN as the 2027 festival theme. That reading does not say the festival theme is the deck's youth program. The [questions page](../questions/open-questions.md) keeps those names open.[^tomtom-1221]
 
 # Proposed field guide
 
@@ -83,3 +86,4 @@ How a visitor moves through these views is on the [interaction page](../simulato
 [^holiday-message]: Holiday message, November 25
 [^official-reread]: Official site, re-read 2026-11-30
 [^experience-guide]: Experience design field guide
+[^tomtom-1221]: Tom Tom partner program, re-read 2026-12-21
