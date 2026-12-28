@@ -4,8 +4,8 @@ title: Grant funder pages, read 2026-12-14
 description: Paraphrase of public funder pages read on December 14, 2026 to check Owen's grant-options scan.
 status: draft
 tags: [ecodome, source, funding, grants]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
-stale_after: "2026-12-28T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
+stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: funder-file
     resource: ../../raw/grant-funder-pages-2026-12-14.md
@@ -62,13 +62,13 @@ sources:
 
 Public funder pages, read on 2026-12-14. The filed paraphrase is [grant-funder-pages-2026-12-14.md](../../raw/grant-funder-pages-2026-12-14.md). Staff names, email addresses, phone numbers, and street addresses were left out. The December 9 scan these pages were checked against is [Owen's grant-options scan](owen-grant-scan-2026-12-09.md).[^funder-file]
 
-The city grants table and the November 20, 2026 news item agree on a $250,000 arts pool, an application period of November 18 through December 31, 2026, and funds available July 1, 2027. The news item limits eligibility to 501(c)(3) nonprofits and sets the close at 11:59 PM on December 31. The $250,000 figure is the program total. This summary's `stale_after` is now 2026-12-28 because that city close is imminent. The December 21 pass did not re-read these funder pages.[^vcf-table][^vcf-news]
+The city grants table and the November 20, 2026 news item agree on a $250,000 arts pool, an application period of November 18 through December 31, 2026, and funds available July 1, 2027. The news item limits eligibility to 501(c)(3) nonprofits and sets the close at 11:59 PM on December 31. The $250,000 figure is the program total. This summary is a historical reading. The December 28 re-read is [grant funder pages, read 2026-12-28](grant-funder-pages-2026-12-28.md).[^vcf-table][^vcf-news]
 
 Virginia Humanities Community Action Grants are up to $1,500, rolling, and require the event no sooner than three months after submission. Opportunity Grants are up to $5,000, opening January 1, 2027 and closing January 31, 2027, with a decision date of March 22, 2027. The FAQ lists 501(c)(3) nonprofits among eligible applicants and says the funder supports interpretation of the arts rather than projects that primarily produce art. Its fiscal-sponsor sentence is about groups that are not recognized Tribal Nations. This reading does not generalize that sentence.[^vh-community][^vh-opportunity][^vh-faq]
 
 The NEA Grants for Arts Projects page sets a Part 1 deadline of February 11, 2027, excludes fiscal sponsors, and sets the earliest start for that cycle at January 1, 2028. STEM Action Grants are up to $5,000, due at noon Eastern on February 12, 2027, and allow a 501(c)(3) public charity or a nonprofit initiative with such a charity as fiscal sponsor. Agog's 2026 call is closed, with a printed range of $25,000 to $200,000, and the page does not announce a 2027 call. Epic MegaGrants, Creative Capital, and the Knight portal showed no open submission window on this date.[^nea-gap][^stem-dates][^stem-about][^agog-call][^epic-mega][^creative-capital][^knight-portal]
 
-The Virginia Commission for the Arts Community Impact page allows a Virginia fiscal agent and prints a deadline of April 1, 2026, which has passed. The Charlottesville Area Community Foundation says it accepts applications from fiscally sponsored projects and does not itself provide fiscal sponsorship. None of these pages names EcoDome.[^vca-impact][^cacf-sponsor][^cacf-funds]
+The Virginia Commission for the Arts Community Impact page allows a Virginia fiscal agent and prints a deadline of April 1, 2026, which has passed. The Charlottesville Area Community Foundation says it accepts applications from fiscally sponsored projects and does not itself provide fiscal sponsorship. None of these pages names EcoDome. The December 28 re-read found a later commission deadline on the same URL. That reading is [grant funder pages, read 2026-12-28](grant-funder-pages-2026-12-28.md).[^vca-impact][^cacf-sponsor][^cacf-funds]
 
 # Where the claims went
 

@@ -4,7 +4,7 @@ title: Pilot budget and sponsorship
 description: Proposed $175,000 pilot goal, set beside donations, membership language, and a $5,000 founding-circle offer.
 status: draft
 tags: [ecodome, pilot, budget, sponsorship]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: explorers-deck
@@ -52,6 +52,12 @@ sources:
   - id: studio-redirect
     resource: /sources/cocolata-studio-redirect-2026-12-14.md
     title: Studio site redirect, 2026-12-14
+  - id: funder-1228
+    resource: /sources/grant-funder-pages-2026-12-28.md
+    title: Grant funder pages, read 2026-12-28
+  - id: studio-1228
+    resource: /sources/cocolata-studio-redirect-2026-12-28.md
+    title: Studio site redirect, 2026-12-28
 ---
 
 # Goal
@@ -105,13 +111,13 @@ The $175,000 allocation is the deck's proposal. Other public pages use different
 - The [official site](../sources/official-site.md) invites founding members and donations. A re-read on 2026-11-30 still does not mention April 2027, $175,000, or a membership price.[^official-site][^official-reread]
 - The April 10, 2025 interview describes a community membership campaign, and describes it as backed by the City of Charlottesville. No amount is stated.[^interview]
 - The [Alignable listing](../sources/alignable-listing.md) lists founding circle memberships, investment and membership opportunities, and corporate sponsorships. No amounts are stated.[^alignable]
-- The studio Founding Stone Circle page, as indexed on 2026-11-30, states one amount: $5,000 once, for a lifetime membership and the benefits on the [values page](../community/values.md). It does not say that sum is a share of the $175,000 pilot, and the live URL no longer served the page. No second tier was in the retrieved text. On 2026-12-14 the studio host, including that path, still redirected away from the project. The destination was not copied.[^founding-members][^studio-redirect]
+- The studio Founding Stone Circle page, as indexed on 2026-11-30, states one amount: $5,000 once, for a lifetime membership and the benefits on the [values page](../community/values.md). It does not say that sum is a share of the $175,000 pilot, and the live URL no longer served the page. No second tier was in the retrieved text. On 2026-12-14 the studio host, including that path, still redirected away from the project. The destination was not copied. On 2026-12-28 the same path and the host root still redirected away. The destination was not copied.[^founding-members][^studio-redirect][^studio-1228]
 
 The insurance-and-permits line above is a planning number. No source records a permit application or a paid fee. The [values page](../community/values.md) is where the community's independence preference is kept next to these asks.
 
 # Grant windows, not a budget line
 
-Owen's December 9 scan of public grant windows, checked on funder pages on December 14, is the [grant options](../community/grant-options.md) page. The amounts there are funders' published ceilings or program totals. They are not added to the $175,000 goal. No application is filed.[^owen-scan][^funder-pages]
+Owen's December 9 scan of public grant windows, checked on funder pages on December 14 and again on December 28, is the [grant options](../community/grant-options.md) page. The amounts there are funders' published ceilings or program totals. They are not added to the $175,000 goal. No application is filed.[^owen-scan][^funder-pages][^funder-1228]
 
 # A separate feasibility range
 
@@ -134,3 +140,5 @@ The [Pacific Domes 50-foot brochure](../sources/pacific-domes-50ft-brochure.md) 
 [^owen-scan]: Owen grant-options scan, December 9
 [^funder-pages]: Grant funder pages, read 2026-12-14
 [^studio-redirect]: Studio site redirect, 2026-12-14
+[^funder-1228]: Grant funder pages, read 2026-12-28
+[^studio-1228]: Studio site redirect, 2026-12-28
