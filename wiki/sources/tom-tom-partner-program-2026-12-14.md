@@ -5,8 +5,8 @@ description: Paraphrase of Tom Tom's partner, festival, and calendar pages on De
 status: draft
 tags: [ecodome, source, pilot, tomtom]
 resource: https://tomtomfoundation.org/partner-program
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-14T18:00:00Z" }
-stale_after: "2026-12-28T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
+stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: partner-file
     resource: ../../raw/tom-tom-partner-program-2026-12-14.md

@@ -21,7 +21,7 @@ sources:
 
 The homepage at <https://ecodomecville.com/>, read again on 2026-11-30. The filed paraphrase is [ecodome-official-site-2026-11-30.md](../../raw/ecodome-official-site-2026-11-30.md). A personal quotation, an email address, and a surname were not carried into concept pages. The November 23 paraphrase is [Official site](official-site.md).[^official-reread-file][^official-reread-url]
 
-The page still says "ECODOME: COMING TO CVILLE" and still describes a 50-foot LED-panel dome for 250 people. That LED sentence is unchanged after Owen's November 25 decision that version 1 is projector-based. This reading does not replace the decision. The six program areas, the sustainability vision, and the three participation asks match the November 23 paraphrase. The page still prints no street address, host, opening date, April 2027 pilot, Tom Tom, or fundraising total.
+The page still says "ECODOME: COMING TO CVILLE" and still describes a 50-foot LED-panel dome for 250 people. That LED sentence is unchanged after Owen's November 25 decision that version 1 is projector-based. This reading does not replace the decision. The six program areas, the sustainability vision, and the three participation asks match the November 23 paraphrase. The page still prints no street address, host, opening date, April 2027 pilot, Tom Tom, or fundraising total. A later reading on 2026-12-28 is [Official site, re-read 2026-12-28](official-site-2026-12-28.md).
 
 # Where the claims went
 

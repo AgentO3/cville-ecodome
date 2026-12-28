@@ -22,7 +22,7 @@ sources:
 
 # What was filed
 
-A check of the studio host on 2026-12-14. The filed note is [cocolata-studio-redirect-2026-12-14.md](../../raw/cocolata-studio-redirect-2026-12-14.md). The founding-members path and the host root both redirected to an unrelated destination. That destination was not copied. A direct fetch of the founding path was also refused with status 403. Neither result served the Founding Stone Circle text. The November 30 index copy remains [Founding Stone Circle page](founding-members.md).[^studio-file][^founding-url][^studio-root]
+A check of the studio host on 2026-12-14. The filed note is [cocolata-studio-redirect-2026-12-14.md](../../raw/cocolata-studio-redirect-2026-12-14.md). The founding-members path and the host root both redirected to an unrelated destination. That destination was not copied. A direct fetch of the founding path was also refused with status 403. Neither result served the Founding Stone Circle text. The November 30 index copy remains [Founding Stone Circle page](founding-members.md). A later check on 2026-12-28 is [Studio site redirect, 2026-12-28](cocolata-studio-redirect-2026-12-28.md).[^studio-file][^founding-url][^studio-root]
 
 # Where the claims went
 

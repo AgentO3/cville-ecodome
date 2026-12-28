@@ -4,8 +4,8 @@ title: "Discord #general, November 23-24"
 description: "Paraphrase of EcoDome Discord #general screenshots from November 23-24, 2026, provided by Owen."
 status: draft
 tags: [ecodome, source, discord, community]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
-stale_after: "2026-12-28T00:00:00Z"
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
+stale_after: "2027-01-04T00:00:00Z"
 sources:
   - id: discord-file
     resource: ../../raw/discord-general-2026-11-23-24.md
@@ -18,7 +18,7 @@ sources:
 
 Owen provided phone screenshots of the EcoDome Discord #general channel for November 23-24, 2026. His assistant paraphrased them into [discord-general-2026-11-23-24.md](../../raw/discord-general-2026-11-23-24.md). The note does not copy messages verbatim. People are named by first name or Discord handle only.[^discord-file]
 
-This summary's previous `stale_after` instant, 2026-12-15T00:00:00Z, has passed. On 2026-12-21 the community Discord still could not be read. The bot login failed with "Used disallowed intents." The filed paraphrase is unchanged. The November 23 video jam and the November 23 evening meeting still have no filed outcome.
+This summary's previous `stale_after` instant, 2026-12-28T00:00:00Z, is today. On 2026-12-28 the community Discord still could not be read. The Discord tools failed because `DISCORD_TOKEN` is required. The gather note for this week reported that the bot login fails with "Used disallowed intents." The filed paraphrase is unchanged. The November 23 video jam and the November 23 evening meeting still have no filed outcome.
 
 # Where the claims went
 

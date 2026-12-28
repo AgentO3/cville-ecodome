@@ -4,7 +4,7 @@ title: Immersive content
 description: Simulator environments, the pilot deck's experiences, the public-site pillars, and the proposed field-guide formats.
 status: draft
 tags: [ecodome, dome, content]
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-21T14:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
 stale_after: "2027-03-01T00:00:00Z"
 sources:
   - id: ears-spec
@@ -37,6 +37,12 @@ sources:
   - id: tomtom-1221
     resource: /sources/tom-tom-partner-program-2026-12-21.md
     title: Tom Tom partner program, re-read 2026-12-21
+  - id: official-1228
+    resource: /sources/official-site-2026-12-28.md
+    title: Official site, re-read 2026-12-28
+  - id: tomtom-1228
+    resource: /sources/tom-tom-partner-program-2026-12-28.md
+    title: Tom Tom partner program, re-read 2026-12-28
 ---
 
 # Pilot experiences
@@ -49,13 +55,13 @@ The deck's readiness list and the [image-to-experience prototype](../prototypes/
 
 # Public site and listings
 
-The [official site](../sources/official-site.md) names six program areas for the venue, without dates or a production schedule. A re-read on 2026-11-30 did not change the six.[^official-reread] They are: immersive experiences and entertainment (performances and screenings); creative workshops in digital arts, sustainability, and design; education and youth programming; community and cultural events, including wellness, markets, and celebrations; an indoor-outdoor activation space; and a future-ready innovation hub aimed at emerging technology. The vision text adds digital literacy and sustainable living.[^official-site]
+The [official site](../sources/official-site.md) names six program areas for the venue, without dates or a production schedule. Re-reads on 2026-11-30 and 2026-12-28 did not change the six.[^official-reread][^official-1228] They are: immersive experiences and entertainment (performances and screenings); creative workshops in digital arts, sustainability, and design; education and youth programming; community and cultural events, including wellness, markets, and celebrations; an indoor-outdoor activation space; and a future-ready innovation hub aimed at emerging technology. The vision text adds digital literacy and sustainable living.[^official-site]
 
 The April 2025 interview describes the interior as immersive media, concerts, storytelling, and educational programming, and says the project is meant to widen access to digital literacy tools and creative technology.[^interview]
 
 The [Alignable listing](../sources/alignable-listing.md) is a catalog, not a calendar. Its about text names virtual reality expeditions, cosmic disco dances, and mindfulness meditation soundbaths. The 23 labels include 360 film screenings, concerts, venue rentals, interactive art, workshops, XR/AR/VR training, youth programs, and corporate sessions. The page truncates several blurbs and gives no prices.[^alignable]
 
-NEXTGEN on the deck and "education and youth programming" on the site are related phrases from different sources. Neither source says they are the same program. A December 21 reading of the Tom Tom partner page names NEXTGEN as the 2027 festival theme. That reading does not say the festival theme is the deck's youth program. The [questions page](../questions/open-questions.md) keeps those names open.[^tomtom-1221]
+NEXTGEN on the deck and "education and youth programming" on the site are related phrases from different sources. Neither source says they are the same program. December 21 and December 28 readings of Tom Tom pages name NEXTGEN as the 2027 festival theme. Those readings do not say the festival theme is the deck's youth program. The [questions page](../questions/open-questions.md) keeps those names open.[^tomtom-1221][^tomtom-1228]
 
 # Proposed field guide
 
@@ -87,3 +93,5 @@ How a visitor moves through these views is on the [interaction page](../simulato
 [^official-reread]: Official site, re-read 2026-11-30
 [^experience-guide]: Experience design field guide
 [^tomtom-1221]: Tom Tom partner program, re-read 2026-12-21
+[^official-1228]: Official site, re-read 2026-12-28
+[^tomtom-1228]: Tom Tom partner program, re-read 2026-12-28

@@ -5,7 +5,7 @@ description: Paraphrase of the EcoDome Charlottesville homepage, accessed Novemb
 status: draft
 tags: [ecodome, source, website]
 resource: https://ecodomecville.com/
-generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-11-30T15:30:00Z" }
+generated: { by: cursor-cloud-agent/grok-4.7, at: "2026-12-28T15:30:00Z" }
 stale_after: "2027-02-01T00:00:00Z"
 sources:
   - id: official-file
@@ -18,6 +18,9 @@ sources:
   - id: official-reread
     resource: /sources/official-site-2026-11-30.md
     title: Official site, re-read 2026-11-30
+  - id: official-1228
+    resource: /sources/official-site-2026-12-28.md
+    title: Official site, re-read 2026-12-28
 ---
 
 # What was filed
@@ -27,6 +30,8 @@ The homepage at <https://ecodomecville.com/>, read on 2026-11-23. The filed para
 # Later reading
 
 The homepage was read again on 2026-11-30. That paraphrase is [Official site, re-read 2026-11-30](official-site-2026-11-30.md). The LED-panel sentence was still there.[^official-reread]
+
+The homepage was read again on 2026-12-28. That paraphrase is [Official site, re-read 2026-12-28](official-site-2026-12-28.md). The LED-panel sentence was still there. The site's WordPress data gave the page a modified time of 2026-12-16.[^official-1228]
 
 # What the November 23 page said
 
@@ -45,3 +50,4 @@ The page headline is "ECODOME: COMING TO CVILLE." It describes a multipurpose ed
 [^official-file]: EcoDome Charlottesville official site, accessed 2026-11-23
 [^official-url]: EcoDome Charlottesville homepage
 [^official-reread]: Official site, re-read 2026-11-30
+[^official-1228]: Official site, re-read 2026-12-28
